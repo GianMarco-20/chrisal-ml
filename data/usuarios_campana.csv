@@ -1,6 +1,6 @@
 edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cita
 23,M,Imperial,Podología,2,0,0,0,0
-65,M,San Antonio,Podología,2,1,0,1,1
+65,M,San Antonio,Podología,2,1,0,1,0
 58,M,Mala,Urología,4,1,2,0,1
 45,M,Cañete,Urología,1,0,0,1,0
 44,M,Mala,Podología,3,1,0,0,0
@@ -32,7 +32,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 45,M,Cañete,Laboratorio,1,0,0,0,0
 32,F,Mala,Urología,2,1,0,0,1
 23,M,Mala,Laboratorio,0,1,1,0,1
-52,F,Mala,Urología,1,1,0,1,0
+52,F,Mala,Urología,1,1,0,1,1
 73,F,Nuevo Imperial,Podología,1,0,0,1,0
 21,M,Cañete,Laboratorio,2,0,0,0,0
 71,M,San Antonio,Podología,0,1,0,1,0
@@ -40,11 +40,11 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 35,F,Mala,Laboratorio,5,2,1,0,1
 57,F,San Antonio,Laboratorio,2,1,0,2,1
 28,F,Asia,Podología,6,1,0,1,1
-65,F,Nuevo Imperial,Laboratorio,0,1,0,0,1
+65,F,Nuevo Imperial,Laboratorio,0,1,0,0,0
 61,F,Cañete,Podología,2,0,0,1,0
 39,M,Asia,Laboratorio,2,1,0,0,1
 22,F,Cañete,Laboratorio,2,0,0,0,0
-78,M,Nuevo Imperial,Urología,3,0,1,2,0
+78,M,Nuevo Imperial,Urología,3,0,1,2,1
 45,M,Chilca,Podología,1,1,0,1,1
 73,M,San Antonio,Laboratorio,0,0,0,1,0
 60,F,Nuevo Imperial,Urología,1,2,0,1,0
@@ -56,7 +56,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 48,M,San Antonio,Laboratorio,0,0,1,0,0
 20,F,Chilca,Urología,2,0,0,2,1
 51,M,San Antonio,Podología,1,1,0,2,0
-27,F,Mala,Laboratorio,0,0,0,0,1
+27,F,Mala,Laboratorio,0,0,0,0,0
 64,F,Mala,Urología,1,1,0,0,1
 60,F,Mala,Urología,2,0,0,1,0
 75,F,San Antonio,Podología,1,0,0,1,0
@@ -84,7 +84,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 27,F,Cañete,Laboratorio,3,1,0,0,0
 69,F,Cañete,Urología,1,0,0,0,0
 57,F,Cañete,Laboratorio,0,0,0,0,0
-61,F,Mala,Laboratorio,3,0,1,0,1
+61,F,Mala,Laboratorio,3,0,1,0,0
 24,F,Mala,Laboratorio,0,1,1,2,0
 37,F,Chilca,Laboratorio,1,1,0,2,1
 65,F,Chilca,Laboratorio,2,1,0,0,1
@@ -94,9 +94,9 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 70,M,Imperial,Laboratorio,2,0,2,1,1
 42,F,Nuevo Imperial,Podología,1,0,0,0,0
 73,M,Chilca,Podología,2,0,0,0,0
-35,M,Mala,Urología,0,2,1,0,0
+35,M,Mala,Urología,0,2,1,0,1
 32,F,Mala,Urología,2,1,0,2,0
-60,F,Asia,Urología,4,0,0,2,0
+60,F,Asia,Urología,4,0,0,2,1
 57,F,Mala,Podología,1,1,0,2,0
 26,F,Mala,Podología,2,0,0,0,0
 69,F,Nuevo Imperial,Laboratorio,4,0,0,2,1
@@ -110,7 +110,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 47,M,Mala,Urología,0,0,0,0,0
 61,F,Nuevo Imperial,Urología,0,0,1,0,0
 35,M,Mala,Podología,3,1,0,0,1
-66,M,Mala,Urología,1,0,0,0,0
+66,M,Mala,Urología,1,0,0,0,1
 52,F,Cañete,Laboratorio,2,1,1,1,1
 46,M,Cañete,Urología,1,1,0,1,1
 49,F,Chilca,Podología,3,1,0,0,1
@@ -120,7 +120,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 33,F,Mala,Urología,1,0,0,0,0
 25,M,Mala,Laboratorio,1,0,1,1,0
 45,M,Mala,Laboratorio,0,1,0,1,1
-59,M,Mala,Podología,2,0,0,0,1
+59,M,Mala,Podología,2,0,0,0,0
 58,F,Mala,Laboratorio,0,0,1,1,1
 47,M,Chilca,Podología,2,1,0,1,1
 71,F,Mala,Urología,1,0,0,0,1
@@ -133,7 +133,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 52,F,Nuevo Imperial,Laboratorio,1,0,1,1,0
 23,M,Mala,Urología,1,0,0,1,0
 52,F,Mala,Podología,2,2,1,0,1
-67,M,Cañete,Laboratorio,2,1,0,1,1
+67,M,Cañete,Laboratorio,2,1,0,1,0
 36,F,Cañete,Urología,1,0,0,1,0
 55,M,Imperial,Urología,2,1,0,2,0
 19,F,Mala,Urología,1,4,0,1,1
@@ -147,7 +147,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 70,M,San Antonio,Urología,2,0,0,1,0
 20,M,Cañete,Urología,0,0,0,1,0
 32,M,Cañete,Urología,2,0,0,1,0
-68,M,Imperial,Urología,0,1,0,1,0
+68,M,Imperial,Urología,0,1,0,1,1
 21,F,Mala,Laboratorio,0,0,0,2,0
 71,M,Mala,Urología,2,0,1,1,0
 35,F,San Antonio,Podología,0,0,0,0,0
@@ -160,7 +160,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 49,M,Nuevo Imperial,Urología,0,1,0,1,0
 66,M,Mala,Laboratorio,4,1,0,1,1
 79,F,Nuevo Imperial,Urología,0,3,0,3,1
-59,M,Nuevo Imperial,Urología,2,0,0,0,0
+59,M,Nuevo Imperial,Urología,2,0,0,0,1
 43,F,Mala,Urología,0,2,0,0,1
 43,F,Cañete,Urología,2,0,0,1,0
 43,F,San Antonio,Urología,4,1,0,2,1
@@ -168,7 +168,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 37,M,Mala,Podología,1,1,0,3,0
 28,F,Mala,Urología,5,1,0,0,1
 38,M,Mala,Laboratorio,3,1,0,0,1
-19,M,San Antonio,Urología,3,0,0,1,0
+19,M,San Antonio,Urología,3,0,0,1,1
 24,M,Nuevo Imperial,Laboratorio,0,0,0,1,0
 23,M,Cañete,Laboratorio,1,0,1,0,0
 65,F,Cañete,Podología,1,1,0,1,0
@@ -183,10 +183,10 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 27,F,Mala,Urología,2,1,0,2,1
 48,M,Chilca,Urología,4,0,1,2,1
 61,F,Mala,Urología,2,1,0,4,1
-48,M,Mala,Urología,1,0,1,0,0
+48,M,Mala,Urología,1,0,1,0,1
 45,M,Mala,Podología,1,0,1,1,0
 28,M,Cañete,Urología,1,1,0,1,1
-41,F,Imperial,Podología,1,0,1,1,1
+41,F,Imperial,Podología,1,0,1,1,0
 32,F,Mala,Urología,3,0,1,2,0
 36,M,Mala,Laboratorio,0,1,0,0,0
 60,F,Mala,Laboratorio,1,0,0,3,1
@@ -198,10 +198,10 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 39,F,San Antonio,Urología,1,0,0,2,0
 25,M,Mala,Podología,1,0,0,0,0
 39,M,Mala,Podología,3,0,1,1,1
-77,F,Nuevo Imperial,Urología,0,1,1,0,0
+77,F,Nuevo Imperial,Urología,0,1,1,0,1
 40,M,Cañete,Podología,4,1,0,1,1
 74,M,Nuevo Imperial,Podología,4,0,0,1,1
-48,M,Nuevo Imperial,Laboratorio,0,1,1,0,1
+48,M,Nuevo Imperial,Laboratorio,0,1,1,0,0
 61,F,San Antonio,Urología,1,0,0,2,0
 46,F,Nuevo Imperial,Podología,2,0,0,0,0
 34,M,Asia,Laboratorio,0,1,0,1,0
@@ -212,7 +212,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 34,M,Asia,Laboratorio,1,0,0,1,0
 62,F,Cañete,Laboratorio,0,2,0,1,1
 66,F,Cañete,Urología,2,0,1,1,0
-45,M,San Antonio,Laboratorio,0,0,0,1,1
+45,M,San Antonio,Laboratorio,0,0,0,1,0
 63,M,Mala,Urología,1,0,0,1,0
 34,F,Cañete,Urología,2,1,1,1,0
 22,F,Asia,Urología,1,1,0,0,0
@@ -230,7 +230,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 51,M,San Antonio,Podología,1,0,0,0,0
 28,M,Chilca,Podología,1,2,1,0,1
 46,M,Asia,Urología,2,0,0,0,0
-71,F,Mala,Laboratorio,1,0,0,0,1
+71,F,Mala,Laboratorio,1,0,0,0,0
 19,M,Chilca,Podología,1,0,1,1,0
 65,F,Mala,Podología,2,1,0,2,1
 48,M,Mala,Laboratorio,1,0,0,1,0
@@ -240,9 +240,9 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 37,M,Asia,Podología,3,2,1,1,1
 56,F,Mala,Urología,1,1,0,1,0
 26,F,Imperial,Urología,2,0,1,0,0
-54,F,San Antonio,Urología,2,0,0,1,0
+54,F,San Antonio,Urología,2,0,0,1,1
 23,M,Nuevo Imperial,Podología,0,0,1,1,0
-58,M,Mala,Podología,2,1,0,1,1
+58,M,Mala,Podología,2,1,0,1,0
 56,M,Mala,Urología,2,1,0,0,1
 23,M,San Antonio,Laboratorio,2,0,0,2,0
 64,M,Mala,Urología,2,0,1,0,0
@@ -255,14 +255,14 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 38,F,Chilca,Urología,1,0,0,1,0
 58,F,Mala,Laboratorio,0,1,0,0,0
 26,F,Imperial,Urología,1,0,0,0,1
-60,F,Mala,Laboratorio,2,0,0,0,1
-24,F,Mala,Podología,4,0,2,2,1
+60,F,Mala,Laboratorio,2,0,0,0,0
+24,F,Mala,Podología,4,0,2,2,0
 28,M,San Antonio,Urología,1,0,0,1,0
-54,F,Mala,Urología,1,2,0,0,0
+54,F,Mala,Urología,1,2,0,0,1
 67,F,Mala,Urología,1,2,0,0,1
-28,F,Cañete,Urología,2,2,1,2,0
-36,M,Mala,Urología,1,0,0,1,0
-75,M,Chilca,Podología,3,0,0,0,1
+28,F,Cañete,Urología,2,2,1,2,1
+36,M,Mala,Urología,1,0,0,1,1
+75,M,Chilca,Podología,3,0,0,0,0
 79,M,Mala,Urología,1,0,0,2,0
 54,M,Mala,Laboratorio,3,1,1,0,1
 45,M,Mala,Urología,1,0,0,0,0
@@ -321,7 +321,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 65,F,Mala,Laboratorio,3,0,0,0,0
 37,F,Mala,Urología,1,0,1,1,0
 24,F,Asia,Laboratorio,1,1,0,2,0
-56,M,Cañete,Urología,2,1,0,1,0
+56,M,Cañete,Urología,2,1,0,1,1
 74,M,Imperial,Podología,3,0,0,1,0
 78,F,San Antonio,Laboratorio,0,1,0,0,0
 32,M,Imperial,Podología,1,0,0,0,0
@@ -331,7 +331,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 52,M,Mala,Laboratorio,2,2,0,0,1
 51,M,Nuevo Imperial,Laboratorio,3,0,1,1,0
 40,M,Mala,Podología,0,0,0,0,0
-37,F,Mala,Podología,0,0,0,3,1
+37,F,Mala,Podología,0,0,0,3,0
 69,M,Mala,Podología,3,1,0,1,1
 46,F,Asia,Laboratorio,3,0,0,0,0
 68,F,Asia,Podología,1,0,0,2,1
@@ -390,7 +390,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 73,F,Asia,Laboratorio,1,0,0,2,1
 27,M,Mala,Urología,3,1,0,0,0
 64,F,Mala,Urología,2,1,1,0,1
-29,M,Cañete,Podología,2,0,1,0,1
+29,M,Cañete,Podología,2,0,1,0,0
 40,M,Nuevo Imperial,Podología,1,0,0,0,0
 55,F,Mala,Laboratorio,2,1,0,0,1
 62,F,Cañete,Podología,1,0,0,3,0
@@ -399,7 +399,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 30,M,Mala,Podología,0,0,1,1,0
 35,F,Cañete,Laboratorio,2,1,0,0,1
 37,M,San Antonio,Laboratorio,0,0,0,2,0
-79,M,Mala,Urología,1,1,0,0,0
+79,M,Mala,Urología,1,1,0,0,1
 66,M,Imperial,Podología,1,0,0,1,0
 37,F,Chilca,Podología,0,3,0,2,1
 78,M,Nuevo Imperial,Podología,2,0,0,0,0
@@ -409,11 +409,11 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 26,M,Mala,Urología,2,0,1,1,0
 75,M,Chilca,Urología,2,0,1,2,1
 18,F,Mala,Urología,1,0,0,1,1
-28,F,Cañete,Laboratorio,1,1,0,1,1
+28,F,Cañete,Laboratorio,1,1,0,1,0
 32,M,Mala,Laboratorio,4,0,0,0,1
 35,F,Chilca,Podología,4,1,0,1,1
 26,F,Mala,Podología,0,0,0,1,0
-19,M,Mala,Urología,1,1,0,1,0
+19,M,Mala,Urología,1,1,0,1,1
 60,F,Mala,Urología,0,1,1,3,1
 78,M,San Antonio,Laboratorio,1,0,1,3,1
 25,M,Cañete,Urología,1,1,0,1,1
@@ -422,7 +422,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 75,M,Imperial,Podología,2,1,0,0,1
 61,M,Mala,Urología,2,0,0,1,0
 65,M,Cañete,Podología,3,1,0,1,1
-54,F,Asia,Laboratorio,1,1,0,0,1
+54,F,Asia,Laboratorio,1,1,0,0,0
 43,M,Mala,Podología,0,0,1,1,0
 30,M,Chilca,Podología,2,1,0,1,0
 71,F,Mala,Podología,1,1,0,0,0
@@ -437,7 +437,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 25,M,San Antonio,Laboratorio,2,1,1,2,1
 53,F,Mala,Podología,3,0,0,0,1
 75,M,Mala,Urología,1,1,0,0,0
-23,M,Mala,Podología,1,0,1,3,1
+23,M,Mala,Podología,1,0,1,3,0
 42,M,San Antonio,Podología,1,0,1,0,0
 78,M,Mala,Podología,0,2,0,1,0
 36,F,Mala,Podología,2,1,0,0,1
@@ -512,7 +512,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 79,M,Nuevo Imperial,Podología,0,2,1,2,1
 64,M,Cañete,Laboratorio,2,1,1,0,1
 70,F,Nuevo Imperial,Laboratorio,8,0,0,2,1
-68,F,Nuevo Imperial,Podología,4,0,1,2,1
+68,F,Nuevo Imperial,Podología,4,0,1,2,0
 77,F,Nuevo Imperial,Laboratorio,2,1,0,2,1
 24,M,Cañete,Urología,4,0,0,0,1
 72,F,San Antonio,Laboratorio,1,1,1,1,1
@@ -538,7 +538,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 46,F,Mala,Podología,1,1,0,0,1
 25,F,San Antonio,Urología,2,0,1,2,0
 51,M,Mala,Urología,0,0,0,1,0
-19,M,Mala,Urología,3,2,0,1,0
+19,M,Mala,Urología,3,2,0,1,1
 61,M,Imperial,Laboratorio,0,0,0,0,0
 21,M,Chilca,Podología,1,1,1,0,0
 30,F,Imperial,Urología,0,3,0,1,1
@@ -555,17 +555,17 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 37,M,Chilca,Urología,1,1,2,1,0
 79,F,Mala,Podología,1,0,0,1,0
 49,F,Cañete,Podología,3,0,1,4,1
-63,M,Chilca,Urología,0,1,0,0,0
+63,M,Chilca,Urología,0,1,0,0,1
 72,F,Nuevo Imperial,Laboratorio,1,1,0,2,0
-67,F,San Antonio,Podología,3,0,0,2,1
+67,F,San Antonio,Podología,3,0,0,2,0
 70,F,Chilca,Urología,1,1,0,0,0
 51,F,Cañete,Podología,1,0,0,0,0
 20,F,Chilca,Laboratorio,3,1,0,1,1
 48,F,Nuevo Imperial,Laboratorio,0,1,0,0,0
-29,M,Mala,Urología,2,1,0,1,0
+29,M,Mala,Urología,2,1,0,1,1
 73,M,Nuevo Imperial,Laboratorio,0,0,0,1,0
 32,F,Imperial,Podología,0,0,0,1,0
-32,F,Imperial,Podología,3,0,0,4,1
+32,F,Imperial,Podología,3,0,0,4,0
 33,F,Chilca,Urología,2,0,1,0,0
 57,M,Imperial,Laboratorio,1,0,0,0,0
 53,F,Mala,Laboratorio,2,3,2,1,1
@@ -576,7 +576,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 18,M,Mala,Urología,1,1,0,0,0
 41,M,Asia,Laboratorio,1,0,0,0,0
 75,M,Imperial,Urología,3,2,0,1,1
-50,M,Mala,Podología,1,1,0,2,1
+50,M,Mala,Podología,1,1,0,2,0
 73,M,Cañete,Podología,1,0,1,1,0
 24,F,Mala,Laboratorio,0,1,1,0,0
 23,M,Cañete,Podología,3,1,0,0,1
@@ -604,7 +604,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 63,F,Chilca,Laboratorio,0,0,0,1,0
 26,M,Mala,Podología,0,2,1,0,1
 69,M,Nuevo Imperial,Laboratorio,0,0,0,0,0
-51,F,Mala,Podología,1,0,2,0,1
+51,F,Mala,Podología,1,0,2,0,0
 38,F,Mala,Podología,1,1,1,2,0
 49,M,Mala,Urología,1,2,0,0,1
 77,M,Mala,Podología,2,1,0,1,1
@@ -644,18 +644,18 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 70,M,Imperial,Urología,2,0,0,0,0
 47,F,Mala,Podología,1,0,0,2,0
 65,M,Mala,Laboratorio,2,1,1,1,1
-38,M,Cañete,Laboratorio,1,1,1,2,1
+38,M,Cañete,Laboratorio,1,1,1,2,0
 46,M,Asia,Urología,1,2,0,0,1
 51,M,Asia,Urología,1,4,0,0,1
 77,M,Mala,Podología,0,0,0,1,0
 70,M,Imperial,Podología,1,2,0,0,1
-48,F,Mala,Podología,3,0,1,1,1
+48,F,Mala,Podología,3,0,1,1,0
 58,F,Mala,Urología,1,0,1,0,0
 30,F,Mala,Laboratorio,1,1,1,1,0
 67,M,Mala,Laboratorio,2,0,0,2,0
 52,M,Mala,Laboratorio,2,0,0,1,0
 51,F,Mala,Podología,1,0,0,1,0
-65,M,Mala,Urología,0,1,0,1,0
+65,M,Mala,Urología,0,1,0,1,1
 57,M,Asia,Podología,1,0,0,1,0
 22,F,Imperial,Urología,1,0,0,1,0
 35,F,Mala,Urología,0,1,1,2,1
@@ -682,14 +682,14 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 62,M,Cañete,Podología,1,0,0,3,0
 26,F,Mala,Laboratorio,4,0,1,0,1
 77,F,Asia,Laboratorio,0,0,0,0,0
-77,M,Chilca,Laboratorio,3,0,2,1,1
+77,M,Chilca,Laboratorio,3,0,2,1,0
 28,M,Mala,Urología,1,0,0,1,1
 67,F,Mala,Laboratorio,3,1,0,1,0
 43,F,Mala,Podología,1,2,1,0,0
-54,M,Nuevo Imperial,Podología,1,0,0,1,1
+54,M,Nuevo Imperial,Podología,1,0,0,1,0
 45,M,San Antonio,Podología,2,0,0,1,0
 66,F,Asia,Urología,2,1,0,0,0
-79,F,Mala,Laboratorio,2,0,0,2,1
+79,F,Mala,Laboratorio,2,0,0,2,0
 67,M,San Antonio,Podología,1,1,1,0,0
 75,F,Mala,Laboratorio,2,0,0,0,0
 76,F,Chilca,Laboratorio,2,1,2,0,1
@@ -737,7 +737,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 59,F,Nuevo Imperial,Urología,3,0,0,1,1
 63,F,Mala,Podología,1,1,1,0,0
 38,M,Cañete,Podología,1,0,0,3,0
-63,M,Cañete,Urología,1,0,0,0,0
+63,M,Cañete,Urología,1,0,0,0,1
 73,M,Asia,Laboratorio,2,0,0,1,1
 68,F,Mala,Podología,3,1,0,0,1
 65,F,Mala,Laboratorio,0,2,0,2,1
@@ -761,11 +761,11 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 63,M,Mala,Podología,3,0,0,0,0
 28,F,Nuevo Imperial,Podología,1,0,1,2,0
 52,M,Mala,Laboratorio,2,0,1,2,1
-76,M,Mala,Urología,2,0,0,0,0
+76,M,Mala,Urología,2,0,0,0,1
 76,M,Mala,Laboratorio,3,1,0,1,1
 40,F,Mala,Podología,0,0,0,1,0
 66,F,Cañete,Podología,0,1,0,0,0
-55,M,Chilca,Podología,3,1,1,2,1
+55,M,Chilca,Podología,3,1,1,2,0
 47,M,Mala,Laboratorio,1,1,1,0,0
 26,M,Cañete,Podología,2,0,0,2,0
 41,F,San Antonio,Urología,2,0,0,0,0
@@ -778,7 +778,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 44,M,Cañete,Laboratorio,1,1,0,0,0
 25,M,Mala,Laboratorio,4,0,0,2,0
 34,M,Cañete,Podología,3,2,0,0,1
-70,F,Nuevo Imperial,Urología,0,1,0,2,0
+70,F,Nuevo Imperial,Urología,0,1,0,2,1
 72,F,Mala,Podología,0,1,1,1,1
 57,F,Imperial,Urología,0,0,1,1,0
 25,F,Nuevo Imperial,Podología,1,1,0,0,0
@@ -794,7 +794,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 62,F,Mala,Podología,1,1,1,1,1
 69,M,Mala,Laboratorio,2,1,1,0,1
 44,M,San Antonio,Podología,1,0,0,1,0
-36,F,Cañete,Urología,3,0,0,0,0
+36,F,Cañete,Urología,3,0,0,0,1
 78,M,San Antonio,Urología,3,0,0,0,0
 46,F,Cañete,Podología,1,1,0,0,0
 37,F,Asia,Podología,3,2,1,1,1
@@ -803,7 +803,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 36,M,Mala,Urología,1,1,1,4,1
 49,M,Mala,Urología,1,4,0,0,1
 74,F,Mala,Urología,0,1,0,1,0
-63,F,Mala,Urología,0,0,0,1,0
+63,F,Mala,Urología,0,0,0,1,1
 66,M,Mala,Urología,2,0,0,1,1
 51,F,Cañete,Urología,2,2,0,2,1
 24,F,San Antonio,Podología,0,2,0,3,0
@@ -817,7 +817,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 69,F,Asia,Urología,0,0,1,1,0
 20,F,Asia,Podología,1,0,0,0,0
 24,M,Mala,Podología,1,1,0,0,0
-59,M,Cañete,Urología,3,0,0,0,0
+59,M,Cañete,Urología,3,0,0,0,1
 79,M,Imperial,Urología,1,0,1,4,1
 19,F,Cañete,Podología,1,1,1,2,1
 59,F,San Antonio,Urología,3,0,0,1,0
@@ -858,7 +858,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 33,F,Imperial,Urología,1,1,0,2,0
 21,F,Asia,Podología,1,0,0,2,0
 59,F,Cañete,Laboratorio,1,1,0,1,0
-67,F,Mala,Urología,1,0,1,2,0
+67,F,Mala,Urología,1,0,1,2,1
 78,M,Chilca,Laboratorio,0,1,0,3,0
 75,M,Mala,Podología,0,0,1,0,0
 25,F,Cañete,Podología,0,0,0,0,0
@@ -870,12 +870,12 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 45,F,San Antonio,Podología,1,1,1,0,0
 20,M,Chilca,Podología,0,1,0,0,0
 46,F,Asia,Podología,1,1,0,1,0
-30,F,Mala,Podología,3,0,0,0,1
+30,F,Mala,Podología,3,0,0,0,0
 25,M,Mala,Urología,2,0,1,0,1
 25,F,Mala,Podología,1,0,0,2,0
 61,M,Nuevo Imperial,Laboratorio,2,1,0,4,0
 49,M,Asia,Urología,1,1,0,1,0
-51,M,Mala,Laboratorio,0,0,1,1,1
+51,M,Mala,Laboratorio,0,0,1,1,0
 64,F,Nuevo Imperial,Laboratorio,1,0,1,0,0
 51,F,Mala,Urología,0,0,2,4,1
 57,F,Asia,Podología,2,0,0,2,0
@@ -884,7 +884,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 45,M,Cañete,Laboratorio,0,1,1,2,0
 27,F,Chilca,Laboratorio,3,0,1,3,1
 68,F,Nuevo Imperial,Podología,2,0,0,2,0
-63,F,Mala,Laboratorio,1,0,1,0,1
+63,F,Mala,Laboratorio,1,0,1,0,0
 21,F,Nuevo Imperial,Laboratorio,1,0,1,0,0
 29,F,Imperial,Laboratorio,0,0,0,0,0
 18,F,Nuevo Imperial,Laboratorio,1,1,1,1,1
@@ -905,7 +905,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 72,F,Chilca,Urología,1,1,0,1,1
 46,M,Asia,Laboratorio,1,0,2,2,0
 61,M,Cañete,Podología,1,0,0,1,0
-43,M,Imperial,Podología,3,0,1,0,1
+43,M,Imperial,Podología,3,0,1,0,0
 28,M,Imperial,Urología,2,0,1,0,1
 41,F,Chilca,Urología,2,1,0,1,0
 23,M,Imperial,Laboratorio,2,2,0,0,1
@@ -917,7 +917,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 46,F,Mala,Laboratorio,0,1,1,0,1
 51,F,Chilca,Laboratorio,2,1,0,1,1
 66,M,Chilca,Podología,2,0,0,0,0
-33,F,Cañete,Urología,3,0,0,1,0
+33,F,Cañete,Urología,3,0,0,1,1
 57,M,Asia,Laboratorio,0,0,0,3,0
 72,M,Mala,Laboratorio,4,1,0,2,1
 53,M,Imperial,Urología,0,0,1,0,0
@@ -928,11 +928,11 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 51,M,Chilca,Laboratorio,1,0,0,2,0
 36,F,Imperial,Urología,0,1,0,0,0
 43,M,Mala,Urología,0,0,0,1,0
-53,M,Nuevo Imperial,Podología,2,0,1,2,1
+53,M,Nuevo Imperial,Podología,2,0,1,2,0
 51,M,Chilca,Podología,1,1,2,3,1
 61,F,San Antonio,Laboratorio,1,1,0,1,1
 33,M,Chilca,Podología,1,0,0,1,0
-58,M,Mala,Urología,1,0,0,1,0
+58,M,Mala,Urología,1,0,0,1,1
 45,F,Chilca,Laboratorio,1,1,0,1,1
 76,M,Mala,Laboratorio,1,1,0,1,1
 27,M,Mala,Podología,2,2,0,2,1
@@ -948,7 +948,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 78,F,Mala,Laboratorio,0,1,0,0,0
 26,F,Mala,Podología,2,0,0,0,0
 76,M,Imperial,Podología,3,1,0,0,1
-35,F,Mala,Urología,1,1,0,0,0
+35,F,Mala,Urología,1,1,0,0,1
 23,F,Asia,Urología,2,1,1,3,1
 36,F,Nuevo Imperial,Urología,1,0,0,0,0
 56,M,Nuevo Imperial,Laboratorio,2,1,0,0,0
@@ -958,7 +958,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 42,M,Nuevo Imperial,Podología,2,0,0,1,0
 57,M,Nuevo Imperial,Urología,2,0,1,1,0
 78,F,Mala,Podología,2,0,0,0,0
-43,F,Asia,Podología,2,0,0,1,1
+43,F,Asia,Podología,2,0,0,1,0
 27,M,Mala,Laboratorio,1,1,0,0,0
 43,M,Mala,Laboratorio,2,1,0,1,0
 70,M,Cañete,Urología,2,0,0,0,0
@@ -1009,7 +1009,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 49,M,Mala,Laboratorio,3,2,0,1,1
 63,F,Mala,Laboratorio,0,2,1,1,1
 50,F,San Antonio,Laboratorio,0,2,2,0,1
-34,F,Mala,Urología,3,0,0,2,0
+34,F,Mala,Urología,3,0,0,2,1
 67,M,Mala,Urología,0,2,0,1,1
 33,M,Nuevo Imperial,Laboratorio,4,0,1,0,1
 37,F,Mala,Laboratorio,1,0,0,0,0
@@ -1037,7 +1037,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 64,F,Asia,Podología,1,1,1,0,0
 73,M,Mala,Laboratorio,0,0,0,1,0
 18,M,Imperial,Urología,0,0,0,2,0
-45,F,Asia,Podología,1,0,2,2,1
+45,F,Asia,Podología,1,0,2,2,0
 69,F,Imperial,Urología,1,0,0,2,1
 61,F,Asia,Urología,2,0,0,1,0
 71,M,Cañete,Laboratorio,3,0,2,0,0
@@ -1048,7 +1048,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 32,F,Mala,Laboratorio,2,0,0,3,0
 55,F,Mala,Urología,0,0,0,2,0
 59,F,Asia,Urología,2,0,0,2,0
-25,F,Cañete,Podología,1,0,1,2,1
+25,F,Cañete,Podología,1,0,1,2,0
 49,F,Nuevo Imperial,Urología,1,1,1,0,1
 40,F,Cañete,Laboratorio,1,0,0,1,0
 49,M,Chilca,Urología,2,1,1,0,1
@@ -1108,7 +1108,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 33,F,Cañete,Laboratorio,0,1,1,0,0
 74,M,Cañete,Urología,3,0,0,0,0
 76,M,Nuevo Imperial,Laboratorio,2,3,0,2,1
-20,F,Chilca,Urología,1,1,0,1,0
+20,F,Chilca,Urología,1,1,0,1,1
 57,F,Mala,Urología,2,1,0,0,1
 32,F,Imperial,Podología,2,1,1,0,1
 29,F,Cañete,Podología,2,0,0,0,0
@@ -1127,13 +1127,13 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 70,M,Mala,Urología,0,0,1,2,1
 70,F,Chilca,Podología,3,2,0,0,0
 57,F,Chilca,Laboratorio,3,1,0,2,1
-52,M,Cañete,Podología,3,0,0,0,1
+52,M,Cañete,Podología,3,0,0,0,0
 58,F,Nuevo Imperial,Podología,1,3,0,3,1
 43,F,Cañete,Laboratorio,1,0,0,0,0
 59,M,San Antonio,Laboratorio,2,1,0,4,1
 67,M,Asia,Laboratorio,2,0,1,3,1
 65,M,Chilca,Podología,4,0,0,1,1
-56,M,Chilca,Laboratorio,0,0,0,2,1
+56,M,Chilca,Laboratorio,0,0,0,2,0
 21,M,Mala,Podología,1,1,0,1,0
 62,M,Chilca,Podología,0,0,0,1,0
 40,F,Imperial,Podología,2,0,0,3,0
@@ -1141,8 +1141,8 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 51,M,Cañete,Laboratorio,0,0,0,2,0
 72,M,Asia,Urología,1,0,0,1,1
 38,M,Chilca,Laboratorio,2,0,0,0,0
-75,F,Mala,Urología,1,1,0,2,0
-70,F,Asia,Podología,2,1,0,0,1
+75,F,Mala,Urología,1,1,0,2,1
+70,F,Asia,Podología,2,1,0,0,0
 38,F,Chilca,Laboratorio,2,0,1,1,1
 47,F,Mala,Podología,2,0,0,0,1
 50,F,Mala,Urología,0,1,0,2,0
@@ -1155,7 +1155,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 74,M,Chilca,Podología,1,0,0,2,0
 36,F,San Antonio,Laboratorio,0,1,0,1,0
 54,F,Mala,Laboratorio,1,1,1,0,1
-25,M,Nuevo Imperial,Podología,2,0,0,3,1
+25,M,Nuevo Imperial,Podología,2,0,0,3,0
 70,F,Mala,Laboratorio,0,1,1,1,1
 41,F,Chilca,Urología,1,3,1,0,1
 39,F,Mala,Laboratorio,0,1,2,3,1
@@ -1164,13 +1164,13 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 70,M,Imperial,Laboratorio,2,0,0,0,1
 50,F,Asia,Podología,0,3,0,1,1
 50,M,San Antonio,Podología,1,0,0,0,0
-24,M,Mala,Laboratorio,1,1,0,1,1
+24,M,Mala,Laboratorio,1,1,0,1,0
 19,F,Mala,Urología,2,1,2,2,1
 42,F,Asia,Urología,2,0,0,1,0
 79,M,Chilca,Podología,3,1,0,2,1
 74,M,Chilca,Podología,0,2,0,2,1
 56,F,Nuevo Imperial,Laboratorio,1,0,2,0,1
-57,F,Cañete,Urología,0,0,0,2,0
+57,F,Cañete,Urología,0,0,0,2,1
 42,M,Nuevo Imperial,Podología,1,0,0,1,0
 29,F,Mala,Urología,2,1,0,3,1
 18,F,Cañete,Urología,2,0,0,0,1
@@ -1178,7 +1178,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 37,F,San Antonio,Laboratorio,3,1,0,0,1
 29,M,Nuevo Imperial,Laboratorio,0,0,0,1,0
 34,F,Cañete,Urología,1,0,1,2,0
-19,F,Imperial,Podología,2,0,0,4,1
+19,F,Imperial,Podología,2,0,0,4,0
 55,M,Cañete,Laboratorio,1,0,0,1,0
 75,F,Mala,Urología,1,0,1,1,0
 60,F,Cañete,Laboratorio,3,1,1,0,1
@@ -1213,12 +1213,12 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 66,M,Asia,Urología,3,3,0,0,1
 46,F,Asia,Podología,1,0,0,0,0
 71,M,Mala,Laboratorio,3,0,0,3,0
-22,M,San Antonio,Urología,3,0,0,0,0
+22,M,San Antonio,Urología,3,0,0,0,1
 25,M,Mala,Urología,1,0,0,0,0
 49,F,Cañete,Podología,2,1,1,2,1
 63,F,Mala,Urología,3,0,0,3,0
 68,M,Nuevo Imperial,Urología,1,0,0,0,0
-45,F,Cañete,Urología,2,1,0,1,0
+45,F,Cañete,Urología,2,1,0,1,1
 58,F,Mala,Podología,2,1,0,0,0
 52,M,Mala,Laboratorio,0,0,2,0,0
 77,M,Mala,Podología,2,0,0,1,0
@@ -1235,10 +1235,10 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 64,F,Cañete,Podología,1,0,0,1,0
 57,F,Mala,Urología,1,0,0,2,0
 39,F,Mala,Laboratorio,1,1,1,1,0
-18,M,Asia,Laboratorio,3,0,0,2,1
+18,M,Asia,Laboratorio,3,0,0,2,0
 25,F,Imperial,Urología,3,0,0,0,0
 36,M,Chilca,Urología,1,1,0,3,0
-20,F,Cañete,Urología,2,1,0,0,0
+20,F,Cañete,Urología,2,1,0,0,1
 49,F,Cañete,Podología,2,1,2,0,0
 66,F,Imperial,Laboratorio,1,1,0,1,0
 77,M,Chilca,Podología,3,0,1,1,0
@@ -1247,7 +1247,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 79,F,Mala,Urología,1,0,0,1,0
 71,F,Imperial,Urología,2,3,0,0,1
 46,F,Mala,Podología,1,1,0,0,1
-38,M,Mala,Podología,3,0,1,0,1
+38,M,Mala,Podología,3,0,1,0,0
 78,F,Imperial,Urología,0,0,0,1,0
 32,F,Mala,Urología,3,1,0,2,0
 43,F,Mala,Laboratorio,1,2,0,0,0
@@ -1255,7 +1255,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 67,F,Chilca,Podología,0,1,0,0,0
 58,F,Imperial,Podología,0,0,0,0,0
 23,F,Mala,Podología,0,0,0,1,0
-31,F,Mala,Podología,2,0,1,0,1
+31,F,Mala,Podología,2,0,1,0,0
 52,F,Chilca,Urología,3,3,1,2,1
 51,M,Nuevo Imperial,Podología,0,1,0,1,1
 67,F,Mala,Laboratorio,1,0,2,2,0
@@ -1283,7 +1283,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 63,M,Asia,Urología,2,1,0,0,1
 42,F,San Antonio,Laboratorio,3,1,0,0,0
 67,F,Mala,Laboratorio,2,0,0,0,0
-41,F,Imperial,Podología,1,0,1,1,1
+41,F,Imperial,Podología,1,0,1,1,0
 21,M,Mala,Urología,1,2,0,2,1
 74,M,Nuevo Imperial,Laboratorio,3,0,1,3,1
 32,M,Mala,Podología,2,1,1,1,1
@@ -1298,7 +1298,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 34,F,Asia,Laboratorio,1,0,0,0,0
 59,M,San Antonio,Laboratorio,2,0,0,1,0
 50,F,Chilca,Urología,1,0,0,1,0
-19,F,Cañete,Urología,0,2,1,1,0
+19,F,Cañete,Urología,0,2,1,1,1
 65,F,Chilca,Laboratorio,0,0,1,2,0
 42,M,Cañete,Podología,4,1,0,0,1
 61,F,Nuevo Imperial,Podología,1,1,1,1,0
@@ -1307,12 +1307,12 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 59,M,Mala,Laboratorio,0,1,0,3,0
 33,M,San Antonio,Podología,2,0,1,0,0
 32,M,Mala,Podología,1,0,1,0,0
-43,M,Nuevo Imperial,Urología,2,0,1,0,0
+43,M,Nuevo Imperial,Urología,2,0,1,0,1
 70,M,San Antonio,Podología,1,1,1,2,1
 50,M,Chilca,Laboratorio,0,0,0,0,0
 39,M,Cañete,Podología,0,0,1,0,0
 66,F,Mala,Urología,2,2,0,1,1
-70,F,Imperial,Podología,2,0,0,1,1
+70,F,Imperial,Podología,2,0,0,1,0
 73,M,Mala,Laboratorio,0,1,0,0,0
 36,F,San Antonio,Laboratorio,1,1,0,2,0
 61,M,Nuevo Imperial,Podología,3,1,0,0,0
@@ -1338,14 +1338,14 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 57,M,Mala,Urología,1,2,1,1,1
 36,F,Mala,Urología,4,0,0,1,1
 66,M,Chilca,Laboratorio,2,2,0,1,1
-43,M,Imperial,Laboratorio,0,1,0,2,1
-51,F,Mala,Urología,1,1,0,0,0
+43,M,Imperial,Laboratorio,0,1,0,2,0
+51,F,Mala,Urología,1,1,0,0,1
 26,F,Mala,Podología,4,0,0,1,1
 25,F,San Antonio,Urología,1,1,1,1,0
 53,F,Mala,Urología,0,0,1,1,1
 29,F,Cañete,Podología,0,0,0,2,0
 79,M,Nuevo Imperial,Podología,1,0,1,0,0
-71,F,Cañete,Podología,1,1,0,1,1
+71,F,Cañete,Podología,1,1,0,1,0
 61,F,Imperial,Podología,0,1,0,1,0
 63,M,Chilca,Podología,1,1,0,1,0
 54,F,Imperial,Laboratorio,4,0,0,3,0
@@ -1364,7 +1364,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 39,F,Cañete,Urología,5,0,0,0,1
 30,M,Nuevo Imperial,Laboratorio,1,0,1,1,0
 52,M,Cañete,Podología,0,1,0,0,0
-19,M,Mala,Podología,3,0,1,1,1
+19,M,Mala,Podología,3,0,1,1,0
 36,F,Chilca,Urología,3,0,2,0,1
 46,F,San Antonio,Laboratorio,3,2,0,2,1
 77,M,Mala,Podología,1,0,1,1,0
@@ -1381,30 +1381,30 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 51,M,Mala,Podología,3,1,0,2,1
 78,M,Chilca,Podología,2,0,0,0,0
 35,F,Mala,Podología,4,0,0,1,0
-39,F,Mala,Laboratorio,3,1,0,1,1
+39,F,Mala,Laboratorio,3,1,0,1,0
 73,M,Chilca,Urología,0,1,1,1,0
 41,F,Imperial,Urología,4,0,1,0,1
 32,M,Nuevo Imperial,Laboratorio,1,0,0,0,0
 52,F,Mala,Laboratorio,0,0,1,3,0
-38,F,Mala,Laboratorio,3,0,0,0,1
+38,F,Mala,Laboratorio,3,0,0,0,0
 73,F,Cañete,Podología,2,1,0,0,0
-74,M,San Antonio,Podología,3,1,0,1,1
+74,M,San Antonio,Podología,3,1,0,1,0
 36,F,Mala,Urología,3,1,0,0,1
 50,M,Cañete,Urología,1,1,2,1,1
 79,F,Chilca,Laboratorio,3,0,1,1,0
 64,F,Cañete,Podología,1,0,0,1,0
 31,M,Asia,Podología,0,0,0,1,0
-54,M,Asia,Urología,2,1,1,0,0
+54,M,Asia,Urología,2,1,1,0,1
 56,F,Mala,Podología,2,0,1,0,1
 58,F,Cañete,Laboratorio,2,1,0,0,1
-19,F,Mala,Podología,2,0,1,1,1
+19,F,Mala,Podología,2,0,1,1,0
 36,M,Cañete,Podología,1,0,1,1,0
 70,F,Cañete,Laboratorio,2,0,0,0,0
 32,F,Cañete,Urología,1,1,0,0,0
 36,F,Mala,Urología,1,0,1,1,0
-37,M,Mala,Podología,3,0,0,1,1
+37,M,Mala,Podología,3,0,0,1,0
 28,F,Chilca,Podología,0,2,0,1,1
-27,M,San Antonio,Laboratorio,1,1,1,0,1
+27,M,San Antonio,Laboratorio,1,1,1,0,0
 39,F,Nuevo Imperial,Urología,3,0,1,1,1
 72,F,Asia,Urología,1,2,0,3,1
 18,F,Imperial,Podología,4,2,1,2,1
@@ -1424,13 +1424,13 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 54,M,San Antonio,Podología,2,2,0,1,1
 59,F,Mala,Laboratorio,0,0,0,1,0
 33,F,San Antonio,Laboratorio,0,0,0,0,0
-68,M,Asia,Urología,1,1,0,1,0
+68,M,Asia,Urología,1,1,0,1,1
 59,F,Mala,Urología,1,0,1,0,1
 73,F,Mala,Podología,6,0,0,0,1
 34,M,Mala,Urología,1,0,0,1,0
 66,M,Mala,Podología,1,0,0,3,0
 47,M,Mala,Podología,0,0,1,1,0
-29,F,Nuevo Imperial,Laboratorio,1,1,1,2,1
+29,F,Nuevo Imperial,Laboratorio,1,1,1,2,0
 28,M,Imperial,Podología,0,0,1,0,0
 52,F,Asia,Laboratorio,0,0,0,0,0
 37,M,San Antonio,Podología,1,0,0,3,0
@@ -1438,7 +1438,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 44,M,Imperial,Podología,1,1,0,2,0
 58,M,Mala,Podología,0,2,3,2,1
 37,F,Mala,Podología,0,1,2,1,0
-77,F,Mala,Podología,2,0,0,3,1
+77,F,Mala,Podología,2,0,0,3,0
 66,F,Mala,Laboratorio,1,0,1,2,0
 49,F,Mala,Podología,1,0,0,2,0
 75,M,Imperial,Urología,3,1,1,0,1
@@ -1453,7 +1453,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 20,F,Nuevo Imperial,Podología,0,0,0,1,0
 21,F,Cañete,Urología,3,0,0,2,0
 33,M,Cañete,Urología,0,1,0,2,0
-53,M,Chilca,Urología,0,1,0,0,0
+53,M,Chilca,Urología,0,1,0,0,1
 22,F,Mala,Urología,0,0,0,2,0
 79,M,Mala,Urología,0,0,0,0,0
 46,F,San Antonio,Laboratorio,1,0,1,2,0
@@ -1507,10 +1507,10 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 33,F,Asia,Laboratorio,2,0,1,1,1
 74,F,Asia,Podología,0,0,1,2,0
 47,M,Mala,Laboratorio,0,0,0,2,0
-71,F,Cañete,Podología,1,2,0,1,1
-60,M,Mala,Podología,1,0,0,4,1
+71,F,Cañete,Podología,1,2,0,1,0
+60,M,Mala,Podología,1,0,0,4,0
 38,F,San Antonio,Laboratorio,1,1,0,0,0
-32,M,Chilca,Urología,2,1,0,0,0
+32,M,Chilca,Urología,2,1,0,0,1
 64,F,Imperial,Podología,2,0,0,1,0
 38,M,Mala,Laboratorio,4,0,0,0,1
 33,M,Mala,Urología,1,1,0,1,1
@@ -1527,7 +1527,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 20,F,San Antonio,Laboratorio,2,2,0,0,1
 37,F,Cañete,Laboratorio,0,0,1,2,0
 26,F,Cañete,Laboratorio,3,1,0,0,0
-19,F,Mala,Podología,2,0,0,2,1
+19,F,Mala,Podología,2,0,0,2,0
 74,M,San Antonio,Urología,3,1,0,2,1
 23,F,Cañete,Laboratorio,1,0,1,1,0
 18,F,Mala,Podología,1,0,0,0,0
@@ -1537,11 +1537,11 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 19,M,Mala,Podología,0,2,0,1,1
 27,F,Cañete,Podología,2,2,0,1,1
 24,M,Imperial,Laboratorio,1,0,1,0,1
-61,M,Mala,Urología,1,0,0,0,0
+61,M,Mala,Urología,1,0,0,0,1
 56,M,Asia,Podología,1,1,1,1,1
 47,M,Mala,Urología,2,0,0,0,0
 32,M,Mala,Podología,4,2,0,1,1
-23,M,Nuevo Imperial,Urología,3,1,1,3,0
+23,M,Nuevo Imperial,Urología,3,1,1,3,1
 53,M,Chilca,Podología,0,0,0,2,0
 32,F,Asia,Laboratorio,2,1,0,1,0
 54,M,Mala,Podología,1,0,0,0,0
@@ -1570,7 +1570,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 74,F,San Antonio,Podología,0,0,2,0,0
 79,F,San Antonio,Podología,1,0,1,1,0
 22,M,Mala,Urología,1,0,0,3,1
-40,F,Imperial,Podología,1,0,0,0,1
+40,F,Imperial,Podología,1,0,0,0,0
 63,F,Mala,Urología,3,0,1,1,1
 68,M,Asia,Podología,3,1,0,2,1
 27,M,Imperial,Podología,0,0,0,1,0
@@ -1579,7 +1579,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 67,F,Mala,Laboratorio,0,1,0,1,1
 25,F,Chilca,Urología,0,1,0,1,0
 55,F,Mala,Laboratorio,5,1,0,0,1
-36,F,Cañete,Podología,1,0,1,2,1
+36,F,Cañete,Podología,1,0,1,2,0
 31,M,Cañete,Podología,3,0,0,1,1
 49,F,Imperial,Laboratorio,1,1,0,1,1
 43,M,Nuevo Imperial,Urología,0,1,0,1,1
@@ -1603,7 +1603,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 63,M,Nuevo Imperial,Podología,1,2,1,1,1
 69,F,Nuevo Imperial,Urología,1,0,0,0,0
 37,M,Cañete,Podología,0,0,1,1,0
-25,F,Cañete,Urología,3,1,0,0,0
+25,F,Cañete,Urología,3,1,0,0,1
 73,F,Mala,Podología,2,0,0,0,0
 27,F,Imperial,Laboratorio,2,0,0,3,0
 54,F,Mala,Podología,1,1,1,0,0
@@ -1618,7 +1618,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 67,F,Mala,Laboratorio,4,0,0,0,1
 49,M,Chilca,Podología,0,1,2,1,0
 25,M,Asia,Laboratorio,1,0,0,1,0
-79,M,Chilca,Laboratorio,2,1,1,0,1
+79,M,Chilca,Laboratorio,2,1,1,0,0
 34,M,Mala,Laboratorio,2,1,1,0,1
 18,M,Nuevo Imperial,Urología,3,2,0,0,1
 75,M,San Antonio,Podología,0,0,1,1,0
@@ -1636,7 +1636,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 43,F,San Antonio,Podología,1,0,0,1,0
 51,M,Mala,Urología,2,1,0,0,1
 28,M,Mala,Urología,1,0,0,1,1
-56,F,Cañete,Urología,1,0,1,0,0
+56,F,Cañete,Urología,1,0,1,0,1
 29,M,Mala,Urología,2,0,1,2,1
 34,M,Mala,Laboratorio,2,0,0,0,1
 62,M,Mala,Podología,0,0,2,0,0
@@ -1649,7 +1649,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 59,F,Mala,Urología,0,0,0,2,0
 78,F,Mala,Laboratorio,1,0,0,2,0
 69,F,Chilca,Podología,2,0,1,0,0
-29,F,Imperial,Podología,2,1,0,0,1
+29,F,Imperial,Podología,2,1,0,0,0
 19,M,Imperial,Podología,0,0,1,0,0
 21,F,Mala,Laboratorio,1,0,0,0,0
 54,F,Mala,Urología,1,1,0,0,1
@@ -1670,19 +1670,19 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 51,M,Imperial,Urología,2,0,0,1,0
 62,F,Mala,Podología,1,1,0,2,1
 65,F,Mala,Laboratorio,1,0,0,1,0
-53,M,Mala,Urología,0,0,1,0,0
+53,M,Mala,Urología,0,0,1,0,1
 34,F,Mala,Urología,2,0,0,1,1
 65,M,Mala,Urología,0,0,0,1,0
 62,M,Cañete,Urología,0,0,0,2,0
 78,F,Mala,Podología,3,0,0,0,0
-27,M,Mala,Podología,3,0,1,0,1
+27,M,Mala,Podología,3,0,1,0,0
 43,M,Mala,Laboratorio,2,1,1,0,1
 75,M,Mala,Laboratorio,0,1,1,0,0
 49,F,Imperial,Laboratorio,0,0,0,2,0
 76,F,Nuevo Imperial,Laboratorio,2,0,0,1,1
 18,F,Mala,Laboratorio,0,0,1,2,0
-20,M,Cañete,Podología,3,0,0,0,1
-67,F,Cañete,Laboratorio,4,0,0,0,1
+20,M,Cañete,Podología,3,0,0,0,0
+67,F,Cañete,Laboratorio,4,0,0,0,0
 40,M,Nuevo Imperial,Urología,2,2,0,0,1
 50,M,Mala,Laboratorio,2,1,1,3,1
 44,M,Mala,Urología,2,0,0,0,0
@@ -1704,7 +1704,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 60,M,Mala,Laboratorio,1,1,0,0,0
 30,M,Asia,Podología,2,1,0,2,1
 75,M,Mala,Podología,1,1,0,2,1
-71,F,Mala,Laboratorio,1,1,1,0,1
+71,F,Mala,Laboratorio,1,1,1,0,0
 78,F,Mala,Podología,1,0,0,0,0
 74,M,Asia,Podología,3,0,1,1,0
 33,M,Mala,Urología,3,0,0,1,0
@@ -1721,7 +1721,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 50,F,Mala,Urología,1,0,0,2,0
 23,M,Asia,Urología,1,0,0,2,0
 63,M,Chilca,Urología,0,1,0,2,0
-58,M,Mala,Laboratorio,0,1,0,1,1
+58,M,Mala,Laboratorio,0,1,0,1,0
 63,F,San Antonio,Laboratorio,2,1,0,0,1
 51,F,Mala,Podología,4,1,0,0,1
 66,F,Mala,Urología,4,0,0,0,1
@@ -1751,11 +1751,11 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 62,F,Mala,Urología,1,0,0,1,1
 75,F,Mala,Podología,2,0,0,1,0
 73,F,Chilca,Podología,1,1,0,1,0
-56,M,Asia,Laboratorio,1,1,0,1,1
+56,M,Asia,Laboratorio,1,1,0,1,0
 42,M,Chilca,Urología,3,0,0,2,0
 56,F,Nuevo Imperial,Laboratorio,4,1,2,1,1
 37,M,Chilca,Urología,5,2,0,0,1
-39,M,Asia,Laboratorio,4,0,1,0,1
+39,M,Asia,Laboratorio,4,0,1,0,0
 55,F,Nuevo Imperial,Laboratorio,1,0,0,0,0
 53,F,Mala,Laboratorio,4,1,1,3,1
 54,M,Nuevo Imperial,Urología,0,2,0,1,1
@@ -1788,7 +1788,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 30,M,Mala,Laboratorio,2,0,0,3,0
 24,F,Cañete,Urología,1,0,0,2,0
 47,F,Mala,Urología,0,0,0,0,0
-64,M,Cañete,Urología,1,0,0,1,0
+64,M,Cañete,Urología,1,0,0,1,1
 54,F,Chilca,Urología,1,0,0,0,1
 72,M,Mala,Urología,4,1,0,1,1
 39,M,Mala,Laboratorio,1,1,0,1,1
@@ -1800,13 +1800,13 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 47,F,Imperial,Podología,1,0,0,1,0
 50,M,Cañete,Laboratorio,0,0,0,1,0
 21,M,Asia,Podología,2,1,0,3,1
-47,M,Mala,Podología,2,1,0,0,1
+47,M,Mala,Podología,2,1,0,0,0
 46,F,Mala,Laboratorio,2,0,0,2,0
-34,M,Chilca,Podología,0,1,0,2,1
+34,M,Chilca,Podología,0,1,0,2,0
 25,M,Imperial,Laboratorio,2,1,0,0,1
 20,M,Cañete,Laboratorio,0,1,0,1,0
 18,F,Asia,Laboratorio,2,1,0,0,0
-47,M,San Antonio,Urología,2,1,1,0,0
+47,M,San Antonio,Urología,2,1,1,0,1
 23,F,Asia,Urología,0,2,1,0,1
 77,M,San Antonio,Podología,0,0,0,1,0
 33,F,Chilca,Podología,3,0,0,0,1
@@ -1818,7 +1818,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 32,M,Mala,Laboratorio,2,0,1,0,0
 33,F,Chilca,Laboratorio,1,1,0,0,0
 26,M,Chilca,Podología,4,1,0,0,1
-36,M,San Antonio,Podología,3,0,2,1,1
+36,M,San Antonio,Podología,3,0,2,1,0
 37,M,Cañete,Podología,4,0,0,0,0
 65,M,Mala,Laboratorio,0,0,0,3,0
 36,M,Cañete,Urología,2,1,0,2,1
@@ -1828,13 +1828,13 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 24,F,Mala,Podología,2,0,0,0,0
 79,M,Asia,Laboratorio,1,0,0,2,1
 56,M,Cañete,Urología,3,0,0,1,0
-78,F,Nuevo Imperial,Laboratorio,0,1,1,2,1
+78,F,Nuevo Imperial,Laboratorio,0,1,1,2,0
 40,F,San Antonio,Laboratorio,1,0,1,0,0
 77,F,Mala,Laboratorio,1,1,0,1,1
 54,F,Cañete,Laboratorio,1,1,0,0,0
 22,F,Cañete,Podología,1,1,0,1,1
 43,M,Mala,Urología,2,0,1,1,0
-26,M,Imperial,Podología,1,0,0,1,1
+26,M,Imperial,Podología,1,0,0,1,0
 76,F,Mala,Urología,1,0,0,2,0
 36,F,Mala,Urología,4,1,1,3,1
 31,M,Mala,Laboratorio,0,0,1,0,0
@@ -1852,7 +1852,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 23,M,Mala,Urología,1,0,0,0,0
 33,M,Cañete,Urología,0,0,0,1,0
 46,F,Imperial,Podología,2,0,0,1,0
-27,F,Mala,Urología,3,0,0,1,0
+27,F,Mala,Urología,3,0,0,1,1
 24,F,Mala,Podología,2,1,0,0,0
 70,M,Nuevo Imperial,Laboratorio,2,0,0,1,1
 41,M,Chilca,Urología,1,0,1,1,0
@@ -1876,8 +1876,8 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 43,F,Chilca,Laboratorio,4,1,0,1,1
 25,M,San Antonio,Podología,1,2,1,1,1
 32,F,Mala,Podología,0,1,0,0,0
-73,F,Cañete,Urología,0,1,0,0,0
-63,M,Asia,Laboratorio,3,0,0,1,1
+73,F,Cañete,Urología,0,1,0,0,1
+63,M,Asia,Laboratorio,3,0,0,1,0
 24,M,Asia,Urología,1,0,0,2,0
 41,F,Mala,Urología,0,0,0,1,0
 34,M,San Antonio,Laboratorio,3,0,0,0,0
@@ -1889,7 +1889,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 43,M,Cañete,Podología,1,1,0,0,0
 21,F,Asia,Laboratorio,0,1,0,1,1
 45,F,Nuevo Imperial,Podología,2,0,0,0,0
-29,M,Mala,Laboratorio,2,0,0,0,1
+29,M,Mala,Laboratorio,2,0,0,0,0
 33,M,Mala,Laboratorio,1,1,1,0,1
 72,F,Asia,Laboratorio,0,0,0,1,0
 62,F,Mala,Laboratorio,1,0,0,3,1
@@ -1898,7 +1898,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 53,M,Mala,Laboratorio,0,0,0,2,0
 72,M,Chilca,Laboratorio,1,0,1,3,0
 64,M,Imperial,Laboratorio,1,0,1,2,0
-39,M,Cañete,Laboratorio,3,1,0,1,1
+39,M,Cañete,Laboratorio,3,1,0,1,0
 51,F,Chilca,Laboratorio,2,0,2,3,1
 50,M,Mala,Podología,3,0,1,1,0
 62,M,Mala,Laboratorio,0,0,1,1,1
@@ -1925,9 +1925,9 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 44,M,Imperial,Urología,0,0,0,0,0
 40,F,Chilca,Laboratorio,1,0,0,2,0
 26,F,Mala,Podología,3,1,1,2,1
-40,F,Mala,Podología,1,0,0,2,1
+40,F,Mala,Podología,1,0,0,2,0
 25,M,Chilca,Podología,3,0,0,1,0
-29,F,Cañete,Laboratorio,0,1,1,0,1
+29,F,Cañete,Laboratorio,0,1,1,0,0
 77,F,Mala,Urología,1,1,0,0,0
 23,F,Cañete,Laboratorio,2,0,0,1,0
 47,M,San Antonio,Podología,1,2,1,0,0
@@ -1944,7 +1944,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 72,M,San Antonio,Laboratorio,0,2,0,1,1
 19,M,Nuevo Imperial,Podología,2,1,0,1,1
 41,F,Chilca,Laboratorio,3,1,1,1,1
-25,M,Imperial,Urología,1,0,1,1,0
+25,M,Imperial,Urología,1,0,1,1,1
 27,F,San Antonio,Laboratorio,0,0,0,0,0
 74,M,Cañete,Laboratorio,3,1,0,1,1
 18,F,Cañete,Urología,2,1,1,0,1
@@ -1957,11 +1957,11 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 42,F,Mala,Urología,3,1,1,2,1
 50,F,Imperial,Laboratorio,5,0,0,1,1
 50,F,Mala,Laboratorio,1,1,0,0,0
-58,M,Asia,Urología,1,0,0,2,0
+58,M,Asia,Urología,1,0,0,2,1
 29,M,Cañete,Laboratorio,1,0,0,0,0
 70,F,Mala,Podología,1,1,0,0,0
 79,M,Mala,Laboratorio,4,1,0,1,1
-26,M,Chilca,Urología,1,1,0,0,0
+26,M,Chilca,Urología,1,1,0,0,1
 68,F,Mala,Laboratorio,3,0,0,0,0
 68,M,Mala,Podología,0,0,0,1,1
 63,F,Mala,Urología,2,0,0,1,1
@@ -2008,12 +2008,12 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 44,F,Cañete,Urología,1,0,0,0,0
 27,M,Cañete,Podología,2,1,0,0,1
 66,M,Cañete,Urología,2,0,0,1,0
-57,F,Asia,Laboratorio,1,0,0,1,1
+57,F,Asia,Laboratorio,1,0,0,1,0
 48,M,Mala,Laboratorio,2,0,1,1,1
 42,F,Chilca,Podología,1,0,0,0,0
-27,M,Mala,Laboratorio,0,0,1,0,1
+27,M,Mala,Laboratorio,0,0,1,0,0
 75,M,Cañete,Laboratorio,1,0,0,1,0
-58,M,Mala,Urología,2,0,0,0,0
+58,M,Mala,Urología,2,0,0,0,1
 37,M,Mala,Urología,2,1,0,1,1
 43,F,Chilca,Urología,1,0,0,1,0
 63,M,Chilca,Urología,1,0,0,0,0
@@ -2038,7 +2038,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 54,M,Imperial,Podología,2,2,0,0,1
 20,M,Mala,Urología,0,0,3,1,1
 79,M,Imperial,Urología,1,2,0,1,1
-45,F,Cañete,Podología,2,1,0,0,1
+45,F,Cañete,Podología,2,1,0,0,0
 35,F,Mala,Podología,2,3,0,1,1
 73,F,Mala,Laboratorio,4,0,0,2,1
 64,F,Mala,Podología,1,0,0,0,0
@@ -2046,17 +2046,17 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 35,M,Mala,Laboratorio,3,2,0,2,1
 79,F,Nuevo Imperial,Podología,0,0,0,0,0
 46,M,Mala,Laboratorio,1,0,0,1,1
-50,M,Imperial,Podología,2,1,0,1,1
+50,M,Imperial,Podología,2,1,0,1,0
 64,F,Mala,Podología,2,0,0,1,1
 58,M,Nuevo Imperial,Urología,1,0,0,0,0
 28,F,Mala,Urología,1,0,1,2,1
 36,F,Asia,Podología,1,0,1,2,1
 40,M,San Antonio,Urología,1,2,1,2,1
-76,M,Mala,Podología,1,0,2,2,1
+76,M,Mala,Podología,1,0,2,2,0
 62,F,Imperial,Urología,1,0,0,0,0
 40,M,Mala,Urología,1,0,0,2,0
 63,M,Chilca,Podología,2,0,0,1,0
-63,M,Chilca,Podología,2,0,2,1,1
+63,M,Chilca,Podología,2,0,2,1,0
 42,F,San Antonio,Laboratorio,1,0,0,3,1
 42,M,Mala,Laboratorio,1,1,0,1,0
 73,M,Mala,Laboratorio,3,1,0,0,1
@@ -2065,7 +2065,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 62,M,Mala,Urología,0,0,1,1,0
 54,M,Nuevo Imperial,Urología,0,0,1,1,0
 49,M,Chilca,Urología,1,2,0,0,1
-62,M,San Antonio,Podología,2,0,0,1,1
+62,M,San Antonio,Podología,2,0,0,1,0
 74,F,Asia,Urología,0,0,0,1,0
 38,F,Mala,Podología,0,1,0,0,0
 43,M,Chilca,Urología,0,0,1,0,0
@@ -2081,7 +2081,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 25,M,Cañete,Laboratorio,1,0,0,0,0
 69,F,Mala,Urología,1,1,0,2,1
 23,M,San Antonio,Podología,2,0,0,0,0
-38,F,Asia,Urología,1,1,1,2,0
+38,F,Asia,Urología,1,1,1,2,1
 59,F,Mala,Urología,2,1,0,2,1
 26,M,Nuevo Imperial,Podología,1,1,0,3,0
 58,F,Asia,Urología,0,0,0,2,1
@@ -2094,13 +2094,13 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 67,F,Mala,Urología,2,1,1,3,1
 30,M,Asia,Podología,0,0,0,2,0
 28,F,Nuevo Imperial,Urología,2,1,0,1,1
-66,F,San Antonio,Urología,2,0,0,2,0
+66,F,San Antonio,Urología,2,0,0,2,1
 76,M,Cañete,Podología,2,0,0,0,0
 71,F,San Antonio,Podología,1,0,0,0,0
 64,M,Imperial,Podología,2,0,0,0,0
 33,F,Imperial,Urología,1,1,1,2,0
 74,M,San Antonio,Laboratorio,2,0,0,0,0
-59,M,Mala,Laboratorio,2,0,0,0,1
+59,M,Mala,Laboratorio,2,0,0,0,0
 28,F,Mala,Urología,0,0,0,1,0
 26,F,San Antonio,Urología,0,1,0,0,0
 72,F,Imperial,Podología,1,1,1,3,1
@@ -2111,7 +2111,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 35,F,Imperial,Urología,1,0,0,0,0
 35,M,Mala,Urología,2,1,0,1,0
 59,M,San Antonio,Podología,2,1,0,0,1
-74,M,Cañete,Urología,1,0,0,0,0
+74,M,Cañete,Urología,1,0,0,0,1
 74,F,Nuevo Imperial,Laboratorio,3,0,0,0,1
 63,F,Mala,Laboratorio,1,0,1,2,1
 30,F,Nuevo Imperial,Urología,1,0,1,0,0
@@ -2149,7 +2149,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 76,M,Chilca,Podología,1,0,0,2,0
 70,F,Imperial,Urología,0,1,0,1,0
 70,M,Mala,Laboratorio,1,0,0,1,0
-38,F,Cañete,Podología,0,0,0,0,1
+38,F,Cañete,Podología,0,0,0,0,0
 37,M,Mala,Podología,2,0,0,0,0
 71,F,Chilca,Laboratorio,1,0,0,1,0
 51,M,Mala,Urología,1,1,0,1,1
@@ -2162,7 +2162,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 68,F,Nuevo Imperial,Laboratorio,2,1,1,1,1
 33,F,Nuevo Imperial,Laboratorio,2,0,0,1,0
 42,F,Mala,Urología,1,1,0,2,1
-74,M,Asia,Laboratorio,2,1,0,1,1
+74,M,Asia,Laboratorio,2,1,0,1,0
 77,F,San Antonio,Podología,3,0,0,0,1
 75,F,Cañete,Laboratorio,0,0,1,0,0
 37,M,Asia,Laboratorio,1,0,0,2,0
@@ -2181,7 +2181,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 46,F,Chilca,Urología,1,0,1,1,0
 61,M,Cañete,Podología,1,0,1,2,0
 32,M,Asia,Podología,2,1,1,2,1
-55,M,Mala,Laboratorio,1,0,0,1,1
+55,M,Mala,Laboratorio,1,0,0,1,0
 57,M,Cañete,Podología,2,0,0,0,0
 57,M,Mala,Podología,3,1,0,3,1
 35,M,Imperial,Laboratorio,3,1,0,0,0
@@ -2221,13 +2221,13 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 29,F,Mala,Urología,4,2,0,2,1
 76,F,Mala,Laboratorio,1,0,0,1,0
 27,M,San Antonio,Laboratorio,0,1,0,1,0
-19,M,Mala,Podología,1,0,1,1,1
+19,M,Mala,Podología,1,0,1,1,0
 44,M,Mala,Podología,1,0,0,3,0
 42,M,Chilca,Laboratorio,1,1,0,3,0
 56,F,Asia,Laboratorio,2,0,0,1,0
 72,F,Mala,Urología,2,1,0,3,1
 75,M,Mala,Podología,2,0,1,0,1
-35,F,Mala,Laboratorio,2,1,0,0,1
+35,F,Mala,Laboratorio,2,1,0,0,0
 78,F,Mala,Laboratorio,2,0,1,0,0
 57,F,Imperial,Podología,1,0,1,3,0
 22,F,Nuevo Imperial,Laboratorio,0,1,2,3,0
@@ -2236,7 +2236,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 54,F,Cañete,Podología,2,0,1,2,0
 67,M,San Antonio,Laboratorio,1,0,0,3,1
 33,M,Mala,Laboratorio,3,0,0,0,0
-34,M,Mala,Urología,2,1,0,2,0
+34,M,Mala,Urología,2,1,0,2,1
 47,M,Asia,Urología,1,3,0,0,1
 72,M,San Antonio,Podología,0,0,0,0,0
 31,F,Mala,Laboratorio,2,1,0,0,1
@@ -2249,7 +2249,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 28,M,Mala,Laboratorio,0,0,0,1,0
 27,M,Mala,Urología,0,1,0,2,0
 44,M,Imperial,Urología,4,0,0,2,1
-49,F,Chilca,Laboratorio,0,2,0,0,1
+49,F,Chilca,Laboratorio,0,2,0,0,0
 52,F,Mala,Laboratorio,1,1,0,2,1
 33,M,Mala,Laboratorio,2,1,1,1,1
 49,M,Imperial,Urología,2,1,0,1,1
@@ -2290,8 +2290,8 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 76,F,Mala,Laboratorio,3,1,1,0,1
 43,F,San Antonio,Laboratorio,2,0,0,1,0
 42,M,Mala,Podología,1,0,0,2,1
-37,M,Asia,Laboratorio,1,1,1,0,1
-32,F,Imperial,Urología,2,0,0,2,0
+37,M,Asia,Laboratorio,1,1,1,0,0
+32,F,Imperial,Urología,2,0,0,2,1
 64,M,Cañete,Podología,3,1,0,1,1
 62,M,Cañete,Podología,2,1,0,2,1
 67,M,San Antonio,Laboratorio,3,1,1,0,1
@@ -2299,11 +2299,11 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 48,M,Mala,Laboratorio,1,1,1,0,0
 31,F,Mala,Urología,2,1,0,0,1
 73,M,Mala,Podología,2,0,1,1,0
-34,F,San Antonio,Urología,3,0,1,0,0
+34,F,San Antonio,Urología,3,0,1,0,1
 26,M,San Antonio,Podología,0,1,0,2,0
 53,F,Cañete,Urología,1,1,0,0,1
 72,F,Mala,Laboratorio,0,0,0,1,1
-74,F,Mala,Urología,0,0,0,2,0
+74,F,Mala,Urología,0,0,0,2,1
 23,M,San Antonio,Laboratorio,2,1,1,1,1
 38,F,Nuevo Imperial,Laboratorio,3,1,0,0,0
 27,M,Mala,Podología,1,0,0,2,0
@@ -2311,7 +2311,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 51,F,Mala,Laboratorio,1,0,0,0,0
 35,M,Asia,Urología,1,1,0,3,0
 22,M,Mala,Laboratorio,2,1,0,1,1
-49,F,Mala,Podología,2,1,0,0,1
+49,F,Mala,Podología,2,1,0,0,0
 21,F,San Antonio,Laboratorio,1,0,0,0,0
 32,F,Mala,Laboratorio,0,1,0,1,0
 18,M,Asia,Laboratorio,2,0,0,1,0
@@ -2320,9 +2320,9 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 70,M,Asia,Urología,4,0,0,2,0
 66,F,Mala,Urología,1,1,0,2,0
 24,F,Mala,Laboratorio,0,1,0,0,0
-20,M,San Antonio,Podología,3,0,0,2,1
+20,M,San Antonio,Podología,3,0,0,2,0
 38,M,Imperial,Podología,5,0,0,1,1
-58,F,Mala,Podología,1,0,1,3,1
+58,F,Mala,Podología,1,0,1,3,0
 64,M,Mala,Urología,0,0,0,1,0
 69,F,Mala,Podología,1,0,0,1,1
 39,M,San Antonio,Podología,1,0,0,0,0
@@ -2376,7 +2376,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 61,M,Cañete,Podología,1,0,1,2,0
 79,M,Cañete,Urología,1,0,0,2,0
 70,F,Mala,Urología,0,0,1,1,0
-26,F,Cañete,Urología,1,1,1,0,0
+26,F,Cañete,Urología,1,1,1,0,1
 79,F,Mala,Podología,1,0,0,0,0
 58,M,Imperial,Podología,1,0,0,1,0
 29,F,Mala,Podología,2,1,2,2,1
@@ -2398,8 +2398,8 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 76,M,Mala,Urología,3,1,0,1,1
 35,F,Mala,Laboratorio,2,1,0,1,1
 33,M,Cañete,Laboratorio,1,0,0,0,0
-63,M,Mala,Laboratorio,0,0,0,0,1
-18,M,Cañete,Urología,1,2,0,0,0
+63,M,Mala,Laboratorio,0,0,0,0,0
+18,M,Cañete,Urología,1,2,0,0,1
 53,M,Mala,Podología,1,0,0,0,0
 64,M,Asia,Podología,1,0,1,1,0
 52,M,Mala,Podología,0,0,0,1,0
@@ -2407,7 +2407,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 69,F,Cañete,Urología,3,2,0,0,1
 41,M,Asia,Podología,0,0,1,0,0
 62,M,Mala,Laboratorio,1,0,0,0,0
-46,M,Mala,Laboratorio,2,0,0,2,1
+46,M,Mala,Laboratorio,2,0,0,2,0
 19,M,Imperial,Podología,0,0,0,1,0
 50,F,Mala,Laboratorio,2,1,0,0,0
 21,F,Cañete,Podología,3,0,0,2,0
@@ -2439,14 +2439,14 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 59,F,Mala,Urología,4,0,1,0,1
 70,F,Nuevo Imperial,Urología,0,0,0,1,0
 22,M,Mala,Urología,2,0,0,0,0
-40,M,Mala,Urología,2,0,0,3,0
+40,M,Mala,Urología,2,0,0,3,1
 18,M,Imperial,Urología,2,1,1,0,1
 18,M,Imperial,Podología,0,0,0,3,0
 31,M,Cañete,Urología,4,0,0,2,1
 55,F,Nuevo Imperial,Urología,3,0,0,2,1
 73,F,Mala,Podología,1,1,1,1,0
 65,M,Imperial,Laboratorio,3,1,1,1,1
-58,F,Asia,Urología,3,0,0,1,0
+58,F,Asia,Urología,3,0,0,1,1
 66,F,Chilca,Podología,2,0,0,0,0
 28,F,Asia,Podología,2,0,0,1,0
 70,F,Mala,Laboratorio,2,0,0,0,0
@@ -2456,11 +2456,11 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 69,F,Nuevo Imperial,Urología,1,0,1,0,0
 47,F,Chilca,Urología,2,0,0,0,1
 70,F,Mala,Laboratorio,3,0,3,1,1
-76,F,San Antonio,Urología,1,1,0,1,0
+76,F,San Antonio,Urología,1,1,0,1,1
 47,M,Mala,Laboratorio,0,0,0,1,0
 21,M,Mala,Laboratorio,1,0,0,0,0
 39,M,Cañete,Laboratorio,3,0,0,1,1
-31,F,Mala,Urología,1,1,0,0,0
+31,F,Mala,Urología,1,1,0,0,1
 47,M,Mala,Urología,2,2,1,1,1
 54,F,Cañete,Urología,2,1,0,1,1
 46,F,Mala,Laboratorio,2,1,1,0,1
@@ -2490,16 +2490,16 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 50,M,Asia,Urología,1,1,0,0,0
 40,F,Cañete,Podología,1,2,0,1,1
 39,F,Mala,Laboratorio,0,0,1,1,0
-34,M,Cañete,Laboratorio,1,0,0,1,1
+34,M,Cañete,Laboratorio,1,0,0,1,0
 75,F,Mala,Urología,0,1,0,0,0
 55,F,Mala,Laboratorio,0,0,0,2,0
 43,M,Imperial,Urología,1,0,0,2,0
 30,F,Mala,Urología,1,0,0,0,1
 67,M,Nuevo Imperial,Laboratorio,0,1,0,1,0
 73,F,Mala,Laboratorio,2,0,0,0,0
-20,M,Mala,Laboratorio,1,0,0,0,1
+20,M,Mala,Laboratorio,1,0,0,0,0
 75,F,Mala,Podología,1,0,1,0,0
-61,M,Mala,Podología,2,0,0,3,1
+61,M,Mala,Podología,2,0,0,3,0
 24,F,Chilca,Podología,0,3,1,2,1
 64,F,Mala,Podología,3,0,0,1,0
 24,M,San Antonio,Podología,0,0,0,0,0
@@ -2507,7 +2507,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 25,M,Asia,Laboratorio,1,1,1,0,1
 46,F,Mala,Podología,1,0,0,1,0
 56,F,Asia,Podología,4,1,0,2,1
-43,M,Cañete,Laboratorio,1,1,0,2,1
+43,M,Cañete,Laboratorio,1,1,0,2,0
 25,M,San Antonio,Podología,3,0,0,1,0
 30,F,Mala,Podología,4,3,0,2,1
 70,M,Chilca,Urología,3,0,0,2,0
@@ -2518,7 +2518,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 60,M,Mala,Laboratorio,3,1,0,2,1
 50,M,Mala,Laboratorio,0,0,0,1,0
 26,M,Mala,Podología,1,0,0,1,0
-79,M,San Antonio,Urología,1,0,0,0,0
+79,M,San Antonio,Urología,1,0,0,0,1
 45,F,Asia,Laboratorio,1,0,0,2,0
 20,M,Mala,Laboratorio,2,0,0,2,0
 31,M,Asia,Podología,1,0,0,0,0
@@ -2532,13 +2532,13 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 74,M,Mala,Urología,3,0,1,1,1
 67,M,Imperial,Urología,1,1,1,1,1
 75,M,Chilca,Laboratorio,1,0,1,0,0
-28,F,Mala,Urología,1,1,0,2,0
+28,F,Mala,Urología,1,1,0,2,1
 67,F,Imperial,Urología,1,3,0,0,1
 78,M,Cañete,Podología,1,1,0,1,0
 38,F,Mala,Podología,2,0,0,1,1
 48,M,San Antonio,Laboratorio,0,1,1,1,0
 50,M,Asia,Laboratorio,1,1,0,1,0
-48,M,Mala,Podología,1,0,0,2,1
+48,M,Mala,Podología,1,0,0,2,0
 35,F,Nuevo Imperial,Urología,3,0,0,1,1
 78,F,Chilca,Laboratorio,3,0,0,1,0
 77,F,San Antonio,Podología,3,0,0,4,1
@@ -2564,14 +2564,14 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 59,M,Mala,Urología,2,0,0,0,1
 43,F,Mala,Urología,3,0,0,1,1
 45,F,Nuevo Imperial,Laboratorio,0,0,1,1,0
-44,M,Mala,Urología,1,1,1,0,0
+44,M,Mala,Urología,1,1,1,0,1
 67,F,Cañete,Laboratorio,2,0,0,2,0
 57,F,Mala,Urología,1,0,1,0,0
 41,F,Mala,Urología,4,2,0,0,1
-75,F,Imperial,Laboratorio,0,1,1,2,1
+75,F,Imperial,Laboratorio,0,1,1,2,0
 67,M,Mala,Urología,4,1,0,1,1
 75,M,Mala,Laboratorio,2,0,0,0,0
-63,F,Chilca,Podología,1,0,0,0,1
+63,F,Chilca,Podología,1,0,0,0,0
 42,M,Imperial,Laboratorio,2,1,2,1,1
 65,M,Mala,Laboratorio,1,0,0,1,0
 38,M,Mala,Urología,2,0,1,2,1
@@ -2583,17 +2583,17 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 46,M,Asia,Podología,3,0,0,0,0
 36,M,Mala,Urología,3,0,0,2,1
 58,F,Cañete,Urología,2,0,0,1,1
-39,F,Cañete,Urología,3,0,1,2,0
+39,F,Cañete,Urología,3,0,1,2,1
 52,M,Nuevo Imperial,Laboratorio,3,1,0,1,1
 40,F,San Antonio,Laboratorio,3,0,0,0,1
 37,M,Mala,Urología,1,1,0,2,1
 78,M,Chilca,Podología,0,1,0,1,0
-39,M,San Antonio,Podología,2,0,0,1,1
-22,F,Asia,Podología,6,0,1,0,1
+39,M,San Antonio,Podología,2,0,0,1,0
+22,F,Asia,Podología,6,0,1,0,0
 41,M,Cañete,Laboratorio,1,0,0,1,0
 50,M,San Antonio,Podología,2,1,2,1,1
 23,M,Mala,Laboratorio,1,0,0,1,0
-36,M,San Antonio,Urología,4,0,0,0,0
+36,M,San Antonio,Urología,4,0,0,0,1
 28,F,San Antonio,Urología,1,0,0,0,0
 49,M,Nuevo Imperial,Podología,2,0,1,1,0
 62,M,Asia,Laboratorio,0,0,0,2,0
@@ -2609,7 +2609,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 33,M,San Antonio,Podología,1,2,2,0,1
 50,M,Asia,Podología,1,0,0,0,0
 69,F,Cañete,Podología,3,1,0,1,0
-78,F,Mala,Laboratorio,0,1,0,0,1
+78,F,Mala,Laboratorio,0,1,0,0,0
 75,F,Cañete,Podología,6,1,0,3,1
 29,M,Mala,Urología,4,0,0,0,1
 55,F,Cañete,Urología,1,1,1,1,1
@@ -2618,7 +2618,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 79,M,Asia,Laboratorio,1,1,0,0,0
 21,F,Imperial,Urología,3,1,0,1,1
 58,M,San Antonio,Urología,1,1,0,0,1
-76,F,Mala,Podología,2,0,0,0,1
+76,F,Mala,Podología,2,0,0,0,0
 70,F,Asia,Urología,3,0,0,0,0
 42,F,Mala,Podología,5,0,0,1,0
 24,F,San Antonio,Podología,3,1,1,0,0
@@ -2645,7 +2645,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 46,M,Asia,Urología,2,0,0,2,1
 46,M,San Antonio,Podología,2,0,0,0,0
 18,F,Mala,Podología,1,0,0,1,0
-53,M,San Antonio,Laboratorio,3,1,0,1,1
+53,M,San Antonio,Laboratorio,3,1,0,1,0
 66,M,Mala,Laboratorio,0,1,1,0,0
 76,M,Asia,Laboratorio,3,1,0,2,1
 38,M,Mala,Laboratorio,1,2,0,0,1
@@ -2665,11 +2665,11 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 48,F,Mala,Laboratorio,3,0,0,1,1
 31,M,Mala,Podología,3,1,0,2,1
 51,F,Cañete,Podología,2,0,0,1,0
-32,F,Mala,Urología,1,1,0,2,0
+32,F,Mala,Urología,1,1,0,2,1
 77,M,Imperial,Podología,4,0,0,0,0
 22,M,Cañete,Podología,2,0,0,1,1
 77,M,Imperial,Podología,2,0,0,1,1
-67,F,San Antonio,Laboratorio,1,0,0,1,1
+67,F,San Antonio,Laboratorio,1,0,0,1,0
 71,M,Imperial,Laboratorio,3,0,1,0,1
 70,M,Asia,Urología,1,0,0,1,0
 29,M,Chilca,Podología,1,0,0,1,1
@@ -2774,13 +2774,13 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 30,F,Mala,Podología,0,0,0,1,0
 61,F,Chilca,Podología,1,0,0,2,0
 51,F,Mala,Laboratorio,0,1,1,3,1
-36,M,Mala,Urología,1,0,1,0,0
+36,M,Mala,Urología,1,0,1,0,1
 50,F,Cañete,Podología,3,0,1,0,1
 73,F,Chilca,Urología,2,1,0,1,1
 42,M,Cañete,Podología,2,0,1,0,0
 20,F,Mala,Urología,1,2,1,2,1
 37,F,Nuevo Imperial,Laboratorio,1,0,0,1,0
-76,F,Nuevo Imperial,Urología,3,0,0,1,0
+76,F,Nuevo Imperial,Urología,3,0,0,1,1
 65,M,Chilca,Urología,2,0,0,2,0
 69,M,Imperial,Urología,0,0,1,1,0
 74,M,Mala,Urología,2,1,0,0,1
@@ -2808,7 +2808,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 35,F,Cañete,Laboratorio,0,0,0,3,0
 37,M,Imperial,Podología,0,2,1,2,1
 67,F,Mala,Urología,0,3,0,0,1
-29,F,Cañete,Podología,1,0,0,0,1
+29,F,Cañete,Podología,1,0,0,0,0
 49,M,Chilca,Laboratorio,2,0,0,0,0
 35,M,Mala,Urología,7,1,0,3,1
 30,F,Cañete,Urología,2,0,0,0,0
@@ -2833,7 +2833,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 67,F,Mala,Laboratorio,4,1,1,1,1
 36,M,Mala,Podología,1,0,1,1,0
 51,F,Cañete,Urología,1,1,0,2,1
-42,F,Chilca,Urología,1,0,0,2,0
+42,F,Chilca,Urología,1,0,0,2,1
 51,M,Mala,Laboratorio,5,1,0,1,1
 77,M,Imperial,Laboratorio,1,2,0,3,1
 73,F,Chilca,Podología,3,0,0,0,0
@@ -2856,7 +2856,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 62,F,Mala,Podología,2,1,1,2,1
 22,M,Imperial,Urología,1,1,0,0,1
 53,F,San Antonio,Urología,2,1,0,3,1
-66,F,Chilca,Podología,0,1,0,1,1
+66,F,Chilca,Podología,0,1,0,1,0
 62,F,San Antonio,Laboratorio,1,0,1,5,1
 45,M,Mala,Laboratorio,1,0,0,1,0
 30,M,San Antonio,Laboratorio,0,0,1,0,0
@@ -2877,14 +2877,14 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 49,F,Chilca,Podología,2,0,1,1,1
 59,M,San Antonio,Urología,1,0,0,0,1
 76,F,Mala,Urología,2,0,0,2,1
-72,M,Cañete,Podología,2,1,0,1,1
+72,M,Cañete,Podología,2,1,0,1,0
 78,F,Mala,Laboratorio,2,0,0,1,1
 20,F,Mala,Podología,2,0,2,1,1
 32,M,Mala,Laboratorio,3,2,0,1,1
 52,M,Cañete,Laboratorio,0,2,0,1,1
 21,F,Nuevo Imperial,Laboratorio,2,0,1,1,0
 40,F,Chilca,Laboratorio,2,1,0,2,0
-27,M,Mala,Laboratorio,3,0,0,0,1
+27,M,Mala,Laboratorio,3,0,0,0,0
 75,M,Mala,Laboratorio,3,1,0,2,1
 21,F,Mala,Urología,3,1,0,1,1
 27,M,Imperial,Laboratorio,1,0,0,0,0
@@ -2902,7 +2902,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 49,M,Imperial,Podología,1,3,0,0,1
 67,F,Mala,Urología,2,1,0,0,1
 71,F,Mala,Podología,1,0,0,0,0
-56,M,Cañete,Urología,3,1,0,0,0
+56,M,Cañete,Urología,3,1,0,0,1
 58,F,Chilca,Urología,5,2,0,2,1
 71,F,Imperial,Podología,2,0,0,0,0
 56,F,San Antonio,Urología,2,1,0,3,1
@@ -2913,18 +2913,18 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 23,F,Mala,Podología,2,0,0,1,0
 47,M,Chilca,Podología,0,1,0,1,0
 32,F,Mala,Laboratorio,0,0,0,0,0
-43,M,Mala,Podología,3,0,0,0,1
+43,M,Mala,Podología,3,0,0,0,0
 45,F,San Antonio,Laboratorio,1,1,0,1,0
 56,F,Cañete,Laboratorio,1,0,0,1,0
 76,F,Cañete,Urología,4,0,1,3,0
-70,M,Imperial,Podología,2,0,0,1,1
+70,M,Imperial,Podología,2,0,0,1,0
 41,M,Mala,Podología,2,1,0,1,1
-38,F,Chilca,Podología,2,2,0,1,1
+38,F,Chilca,Podología,2,2,0,1,0
 65,M,Mala,Podología,1,1,0,3,1
 25,M,Cañete,Urología,0,1,1,5,0
 51,M,Mala,Podología,0,1,1,0,1
 44,M,San Antonio,Laboratorio,1,1,0,0,0
-29,F,Mala,Urología,1,0,0,5,0
+29,F,Mala,Urología,1,0,0,5,1
 56,M,Imperial,Podología,0,1,1,1,0
 37,M,Imperial,Laboratorio,0,0,1,0,0
 29,F,Imperial,Podología,1,1,0,2,0
@@ -2937,11 +2937,11 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 32,F,San Antonio,Urología,0,0,0,0,0
 65,F,Mala,Laboratorio,0,0,1,2,0
 62,M,Asia,Laboratorio,1,1,2,2,1
-73,M,Cañete,Urología,1,0,0,2,0
+73,M,Cañete,Urología,1,0,0,2,1
 28,F,Imperial,Podología,4,0,0,0,1
 62,F,Cañete,Podología,3,0,0,0,0
 76,F,San Antonio,Urología,1,1,0,1,0
-65,F,Mala,Laboratorio,1,0,0,0,1
+65,F,Mala,Laboratorio,1,0,0,0,0
 29,M,Imperial,Laboratorio,0,1,0,0,0
 68,F,Mala,Podología,4,0,1,2,1
 24,F,Mala,Podología,2,2,0,3,1
@@ -2956,13 +2956,13 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 35,M,Asia,Podología,2,1,0,1,1
 79,M,San Antonio,Urología,2,0,0,0,1
 24,F,Chilca,Podología,0,0,1,2,1
-48,M,Mala,Podología,0,1,0,0,1
+48,M,Mala,Podología,0,1,0,0,0
 49,M,Cañete,Podología,1,0,0,0,1
 47,M,Mala,Laboratorio,2,0,0,0,1
 75,F,Mala,Podología,2,0,2,1,0
 44,M,Mala,Podología,0,1,0,5,1
 78,M,Chilca,Urología,3,0,0,2,1
-22,F,Mala,Laboratorio,1,0,0,1,1
+22,F,Mala,Laboratorio,1,0,0,1,0
 63,M,Cañete,Urología,0,0,0,3,1
 54,F,Mala,Podología,1,0,0,0,0
 32,M,Cañete,Urología,1,0,0,0,0
@@ -2975,7 +2975,7 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 78,F,Nuevo Imperial,Urología,2,1,1,1,1
 19,M,Nuevo Imperial,Laboratorio,2,4,1,0,1
 47,M,Mala,Urología,1,0,0,1,0
-48,M,Cañete,Podología,0,1,0,1,1
+48,M,Cañete,Podología,0,1,0,1,0
 73,F,Mala,Urología,4,1,0,2,0
 35,F,Mala,Urología,4,0,1,0,1
 47,M,Cañete,Urología,1,0,1,3,0
@@ -2992,10 +2992,10 @@ edad,sexo,distrito,campana,clics,mensajes,comentarios,visitas_previas,agendo_cit
 46,F,Mala,Laboratorio,0,0,0,4,1
 57,F,Cañete,Laboratorio,2,1,1,1,1
 29,M,Nuevo Imperial,Laboratorio,1,0,0,2,0
-71,M,Nuevo Imperial,Urología,2,0,0,0,0
+71,M,Nuevo Imperial,Urología,2,0,0,0,1
 65,F,San Antonio,Laboratorio,2,1,1,2,0
 57,F,Asia,Podología,1,0,0,1,1
 36,M,San Antonio,Podología,3,0,0,2,0
 39,M,Imperial,Podología,3,0,0,2,0
-44,M,Imperial,Podología,2,0,0,0,1
+44,M,Imperial,Podología,2,0,0,0,0
 59,F,Imperial,Urología,2,2,1,4,1

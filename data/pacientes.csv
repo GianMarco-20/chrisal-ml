@@ -21,10 +21,10 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 60,F,Imperial,Facebook pago,Medicina general,2,1,135,0,1
 30,F,Mala,Facebook pago,Laboratorio,3,3,39,1,1
 66,M,San Antonio,Facebook pago,Medicina general,5,1,254,1,1
-73,M,Asia,WhatsApp,Laboratorio,1,0,77,0,0
+73,M,Asia,WhatsApp,Laboratorio,1,0,77,0,1
 51,F,Cañete,Facebook orgánico,Podología,6,1,114,1,0
 29,M,San Antonio,WhatsApp,Podología,1,1,42,1,1
-81,F,Mala,WhatsApp,Laboratorio,2,1,340,0,0
+81,F,Mala,WhatsApp,Laboratorio,2,1,340,0,1
 42,M,Chilca,Facebook orgánico,Podología,6,0,86,1,0
 69,F,Cañete,Facebook pago,Podología,3,0,350,0,1
 30,M,Mala,WhatsApp,Medicina general,4,1,96,1,0
@@ -136,7 +136,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 27,M,Mala,Referido,Urología,3,2,214,1,0
 56,F,Mala,Facebook pago,Urología,5,0,200,1,1
 66,M,Mala,Facebook orgánico,Urología,4,0,134,0,0
-35,M,Mala,Referido,Laboratorio,1,0,290,0,0
+35,M,Mala,Referido,Laboratorio,1,0,290,0,1
 80,M,Cañete,Referido,Urología,1,3,376,1,1
 77,F,Mala,WhatsApp,Medicina general,6,2,175,1,0
 29,F,Cañete,Facebook pago,Medicina general,5,0,291,0,0
@@ -256,7 +256,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 31,F,Mala,Referido,Laboratorio,4,4,173,0,1
 65,F,Asia,WhatsApp,Urología,5,1,51,0,0
 23,M,San Antonio,Facebook pago,Urología,7,2,89,0,0
-68,F,Mala,Referido,Laboratorio,2,0,354,0,0
+68,F,Mala,Referido,Laboratorio,2,0,354,0,1
 32,M,Mala,Facebook pago,Urología,6,0,186,0,0
 38,M,Chilca,Facebook pago,Podología,5,2,104,0,0
 56,M,Mala,Facebook orgánico,Urología,7,0,219,1,0
@@ -265,7 +265,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 51,M,Nuevo Imperial,Facebook orgánico,Podología,4,1,241,1,0
 60,F,Chilca,WhatsApp,Podología,3,0,382,1,1
 57,M,Nuevo Imperial,Facebook orgánico,Podología,1,0,113,1,0
-31,M,Cañete,WhatsApp,Laboratorio,4,1,331,1,0
+31,M,Cañete,WhatsApp,Laboratorio,4,1,331,1,1
 64,M,Mala,WhatsApp,Medicina general,4,1,166,0,0
 82,F,Mala,Referido,Laboratorio,1,1,357,1,1
 55,F,Mala,WhatsApp,Podología,8,0,29,0,0
@@ -295,7 +295,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 78,F,San Antonio,Facebook orgánico,Podología,9,0,231,1,0
 52,M,San Antonio,Facebook orgánico,Laboratorio,6,1,282,0,1
 76,F,Mala,Referido,Laboratorio,2,1,28,1,1
-52,M,Asia,Referido,Laboratorio,8,0,368,1,0
+52,M,Asia,Referido,Laboratorio,8,0,368,1,1
 51,M,Cañete,Referido,Podología,7,0,368,0,0
 30,M,Asia,Facebook pago,Medicina general,4,1,153,1,0
 82,M,Nuevo Imperial,WhatsApp,Laboratorio,3,0,177,0,0
@@ -303,7 +303,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 37,M,Chilca,Facebook pago,Medicina general,5,0,72,0,0
 74,F,Cañete,WhatsApp,Urología,3,0,354,0,0
 33,F,Chilca,WhatsApp,Medicina general,1,0,357,0,0
-24,M,Mala,Referido,Laboratorio,8,2,231,0,0
+24,M,Mala,Referido,Laboratorio,8,2,231,0,1
 62,F,Chilca,Facebook orgánico,Laboratorio,8,0,173,1,0
 68,F,Nuevo Imperial,WhatsApp,Podología,9,0,272,0,0
 56,M,Asia,Facebook orgánico,Podología,4,1,202,0,0
@@ -389,7 +389,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 23,F,Mala,WhatsApp,Urología,8,0,279,0,0
 20,M,Mala,Referido,Laboratorio,1,0,61,0,0
 40,F,Cañete,Facebook pago,Urología,8,1,212,1,1
-45,M,San Antonio,Facebook orgánico,Laboratorio,4,1,283,0,0
+45,M,San Antonio,Facebook orgánico,Laboratorio,4,1,283,0,1
 69,F,Mala,Referido,Urología,3,1,208,1,0
 49,F,Mala,WhatsApp,Laboratorio,5,0,65,0,0
 34,M,Cañete,WhatsApp,Podología,8,1,125,1,1
@@ -449,7 +449,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 44,F,Mala,Referido,Urología,6,0,346,1,0
 42,M,Nuevo Imperial,Facebook orgánico,Urología,9,1,383,1,1
 69,M,Mala,Referido,Laboratorio,4,1,349,1,1
-68,M,Mala,Facebook orgánico,Laboratorio,2,0,263,0,0
+68,M,Mala,Facebook orgánico,Laboratorio,2,0,263,0,1
 18,F,Cañete,WhatsApp,Podología,9,2,77,1,0
 40,M,Nuevo Imperial,Facebook orgánico,Urología,1,0,325,1,1
 69,F,Mala,WhatsApp,Medicina general,5,1,390,1,1
@@ -539,7 +539,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 51,F,Mala,WhatsApp,Podología,7,0,251,1,1
 60,F,Mala,Referido,Laboratorio,9,2,399,0,1
 66,F,Cañete,Facebook orgánico,Laboratorio,1,1,76,1,0
-73,M,Mala,Facebook orgánico,Laboratorio,8,2,374,0,0
+73,M,Mala,Facebook orgánico,Laboratorio,8,2,374,0,1
 66,M,San Antonio,Referido,Laboratorio,8,0,138,0,0
 37,F,Asia,WhatsApp,Podología,8,0,8,0,0
 67,M,Cañete,Facebook pago,Laboratorio,3,1,185,0,0
@@ -588,7 +588,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 37,F,Mala,Facebook orgánico,Medicina general,1,1,170,1,1
 36,M,Mala,Facebook pago,Podología,9,0,263,1,0
 76,M,Imperial,Facebook orgánico,Urología,1,1,243,1,0
-62,M,Chilca,WhatsApp,Laboratorio,2,2,25,1,0
+62,M,Chilca,WhatsApp,Laboratorio,2,2,25,1,1
 47,M,Chilca,Facebook pago,Podología,6,0,291,0,0
 71,F,Imperial,Facebook orgánico,Medicina general,2,3,395,0,1
 67,F,Cañete,Facebook pago,Podología,5,0,59,1,0
@@ -706,7 +706,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 42,M,Mala,Referido,Medicina general,9,2,127,0,0
 65,F,Cañete,Referido,Urología,3,1,282,0,1
 18,F,Imperial,Facebook pago,Medicina general,5,0,84,1,0
-66,F,Imperial,Facebook pago,Laboratorio,1,0,113,1,0
+66,F,Imperial,Facebook pago,Laboratorio,1,0,113,1,1
 27,F,Chilca,WhatsApp,Podología,2,1,159,1,1
 78,M,Mala,Facebook pago,Podología,4,1,193,0,0
 37,M,Imperial,Referido,Podología,4,1,110,0,0
@@ -714,7 +714,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 62,M,Cañete,Referido,Podología,2,0,323,1,0
 35,M,Asia,Facebook orgánico,Urología,9,0,111,0,0
 74,F,Nuevo Imperial,Facebook pago,Medicina general,8,1,73,1,0
-30,F,Nuevo Imperial,Facebook orgánico,Laboratorio,9,0,317,0,0
+30,F,Nuevo Imperial,Facebook orgánico,Laboratorio,9,0,317,0,1
 78,M,Cañete,Facebook pago,Podología,3,0,111,1,0
 52,M,Nuevo Imperial,Facebook pago,Laboratorio,6,0,284,0,0
 49,F,Chilca,Facebook orgánico,Podología,5,0,381,0,1
@@ -863,11 +863,11 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 20,F,San Antonio,Facebook orgánico,Laboratorio,3,1,75,1,0
 44,F,Nuevo Imperial,Facebook pago,Laboratorio,5,0,36,0,0
 41,F,Mala,WhatsApp,Medicina general,7,0,64,0,0
-59,M,Cañete,Facebook orgánico,Laboratorio,6,1,275,0,0
+59,M,Cañete,Facebook orgánico,Laboratorio,6,1,275,0,1
 64,F,Cañete,Facebook pago,Medicina general,5,0,63,1,0
 23,M,Cañete,WhatsApp,Urología,4,1,255,0,0
 46,F,San Antonio,WhatsApp,Medicina general,6,1,285,1,0
-36,M,Mala,Facebook pago,Laboratorio,5,0,229,0,0
+36,M,Mala,Facebook pago,Laboratorio,5,0,229,0,1
 83,F,Imperial,Referido,Urología,4,1,25,0,0
 37,F,San Antonio,WhatsApp,Urología,8,0,50,0,0
 20,M,Cañete,Referido,Urología,8,0,335,0,0
@@ -888,7 +888,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 27,F,Cañete,Facebook orgánico,Urología,1,1,186,1,1
 44,M,Imperial,Referido,Medicina general,1,0,76,1,1
 29,M,Mala,Facebook orgánico,Medicina general,6,0,52,0,0
-24,F,Cañete,WhatsApp,Laboratorio,7,1,222,0,0
+24,F,Cañete,WhatsApp,Laboratorio,7,1,222,0,1
 68,F,Mala,Referido,Urología,3,0,179,1,1
 74,M,Mala,WhatsApp,Laboratorio,5,0,102,0,0
 68,M,Mala,Facebook pago,Laboratorio,2,0,137,0,0
@@ -922,7 +922,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 47,F,Mala,Facebook orgánico,Medicina general,1,0,296,0,1
 20,M,Mala,WhatsApp,Laboratorio,6,0,335,0,0
 35,M,Chilca,Facebook pago,Podología,9,0,271,1,0
-47,F,Mala,WhatsApp,Laboratorio,3,0,208,0,0
+47,F,Mala,WhatsApp,Laboratorio,3,0,208,0,1
 26,F,Mala,Facebook orgánico,Medicina general,7,0,284,0,0
 69,F,Chilca,Referido,Urología,8,1,37,0,0
 41,F,Mala,WhatsApp,Laboratorio,9,0,45,0,0
@@ -1005,7 +1005,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 28,M,Cañete,WhatsApp,Podología,9,1,209,1,0
 33,F,Mala,WhatsApp,Medicina general,7,0,44,0,0
 59,F,Cañete,Facebook orgánico,Urología,9,2,124,1,0
-79,M,Imperial,Facebook orgánico,Laboratorio,5,0,125,0,0
+79,M,Imperial,Facebook orgánico,Laboratorio,5,0,125,0,1
 84,M,Cañete,WhatsApp,Medicina general,9,1,392,0,0
 25,M,Mala,WhatsApp,Medicina general,1,1,28,0,0
 82,M,Chilca,Referido,Laboratorio,4,0,37,0,0
@@ -1049,15 +1049,15 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 77,M,Mala,Facebook pago,Urología,8,1,163,1,0
 46,F,Asia,Referido,Urología,2,1,242,0,1
 18,F,Nuevo Imperial,WhatsApp,Laboratorio,2,1,295,0,0
-27,F,Chilca,Facebook orgánico,Laboratorio,8,1,171,1,0
+27,F,Chilca,Facebook orgánico,Laboratorio,8,1,171,1,1
 37,M,Imperial,Facebook pago,Urología,6,0,330,1,0
 37,F,Imperial,WhatsApp,Medicina general,6,0,120,0,0
 41,M,Mala,Facebook orgánico,Laboratorio,6,0,108,1,0
-81,M,Imperial,Facebook orgánico,Laboratorio,4,3,193,1,0
+81,M,Imperial,Facebook orgánico,Laboratorio,4,3,193,1,1
 63,M,Asia,WhatsApp,Laboratorio,9,0,202,0,0
 30,M,Mala,Facebook pago,Medicina general,5,1,129,1,1
 65,F,Cañete,Facebook pago,Medicina general,1,1,134,1,0
-21,M,Imperial,Facebook pago,Laboratorio,3,0,124,1,0
+21,M,Imperial,Facebook pago,Laboratorio,3,0,124,1,1
 22,F,Chilca,Facebook orgánico,Laboratorio,9,2,185,0,0
 61,F,Mala,WhatsApp,Medicina general,5,0,278,1,0
 32,M,San Antonio,Referido,Podología,7,0,119,1,0
@@ -1149,7 +1149,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 58,M,Chilca,Referido,Podología,8,0,208,0,0
 19,F,San Antonio,Referido,Medicina general,7,0,102,0,0
 75,M,Cañete,Facebook pago,Podología,8,0,148,0,0
-20,M,Asia,Facebook pago,Laboratorio,4,0,92,1,0
+20,M,Asia,Facebook pago,Laboratorio,4,0,92,1,1
 51,M,Mala,WhatsApp,Medicina general,7,0,376,0,0
 62,F,Mala,Facebook orgánico,Urología,2,0,321,1,1
 45,M,Nuevo Imperial,WhatsApp,Laboratorio,1,0,240,0,0
@@ -1157,7 +1157,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 34,F,Mala,WhatsApp,Medicina general,7,0,339,0,1
 74,M,Mala,Facebook orgánico,Laboratorio,6,0,142,1,0
 26,M,Cañete,Facebook orgánico,Medicina general,5,0,106,1,0
-65,M,Chilca,Referido,Laboratorio,6,1,365,0,0
+65,M,Chilca,Referido,Laboratorio,6,1,365,0,1
 37,M,Mala,Referido,Urología,4,1,149,0,1
 18,M,Imperial,Referido,Medicina general,3,0,21,0,0
 45,F,Nuevo Imperial,Facebook orgánico,Medicina general,3,0,315,1,0
@@ -1216,7 +1216,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 39,M,Asia,WhatsApp,Urología,4,1,11,1,0
 54,M,Asia,Facebook pago,Podología,9,1,381,1,1
 31,M,Chilca,Facebook orgánico,Podología,6,0,116,0,0
-18,M,Cañete,WhatsApp,Laboratorio,3,0,291,1,0
+18,M,Cañete,WhatsApp,Laboratorio,3,0,291,1,1
 64,F,San Antonio,Facebook orgánico,Medicina general,2,0,211,0,1
 31,F,Cañete,Facebook pago,Urología,4,3,73,0,1
 52,M,Mala,Facebook orgánico,Urología,3,2,326,0,1
@@ -1268,7 +1268,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 36,M,Mala,WhatsApp,Urología,3,0,18,0,0
 68,F,Imperial,Facebook orgánico,Laboratorio,1,0,286,1,0
 82,F,Mala,WhatsApp,Laboratorio,2,0,188,1,1
-25,F,San Antonio,Referido,Laboratorio,6,1,372,0,0
+25,F,San Antonio,Referido,Laboratorio,6,1,372,0,1
 35,F,Mala,Facebook orgánico,Laboratorio,3,0,156,1,0
 28,F,Cañete,Facebook pago,Laboratorio,9,2,155,0,0
 50,F,San Antonio,WhatsApp,Podología,5,0,24,1,0
@@ -1315,7 +1315,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 79,M,Chilca,Referido,Laboratorio,7,1,39,0,0
 25,M,Imperial,Referido,Urología,5,0,320,0,0
 75,M,San Antonio,Facebook orgánico,Medicina general,7,2,346,0,1
-42,M,Asia,Facebook orgánico,Laboratorio,2,0,207,0,0
+42,M,Asia,Facebook orgánico,Laboratorio,2,0,207,0,1
 69,M,Chilca,WhatsApp,Podología,2,0,230,0,0
 37,F,Nuevo Imperial,Referido,Urología,3,0,367,0,0
 21,F,Mala,Facebook orgánico,Podología,8,1,386,1,1
@@ -1404,11 +1404,11 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 57,M,Mala,Facebook pago,Podología,5,0,289,1,0
 68,M,Nuevo Imperial,WhatsApp,Laboratorio,1,1,106,1,0
 47,F,Imperial,Facebook orgánico,Urología,4,0,324,0,0
-35,F,Mala,Referido,Laboratorio,3,0,138,1,0
+35,F,Mala,Referido,Laboratorio,3,0,138,1,1
 36,M,Cañete,Facebook orgánico,Podología,8,1,390,0,1
-18,M,Mala,WhatsApp,Laboratorio,4,1,344,0,0
+18,M,Mala,WhatsApp,Laboratorio,4,1,344,0,1
 77,M,Mala,WhatsApp,Laboratorio,1,0,32,1,0
-53,M,Mala,WhatsApp,Laboratorio,3,0,300,1,0
+53,M,Mala,WhatsApp,Laboratorio,3,0,300,1,1
 41,F,Imperial,Referido,Medicina general,8,0,288,0,1
 65,F,Asia,WhatsApp,Laboratorio,1,0,126,0,1
 26,F,San Antonio,Facebook pago,Laboratorio,2,0,367,0,1
@@ -1430,7 +1430,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 77,F,Chilca,Referido,Medicina general,5,0,198,0,0
 74,M,Chilca,WhatsApp,Medicina general,4,2,340,1,1
 60,F,Chilca,Facebook pago,Laboratorio,9,2,372,1,1
-46,F,Chilca,Referido,Laboratorio,5,2,327,0,0
+46,F,Chilca,Referido,Laboratorio,5,2,327,0,1
 28,F,Mala,WhatsApp,Podología,4,0,318,0,1
 31,M,Asia,Facebook pago,Medicina general,8,0,315,0,0
 44,F,Asia,Facebook orgánico,Podología,9,0,198,0,1
@@ -1439,7 +1439,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 58,M,Mala,Referido,Urología,3,0,378,0,1
 80,F,Chilca,Facebook pago,Urología,2,0,354,1,1
 31,F,Imperial,WhatsApp,Medicina general,8,0,244,1,0
-67,M,Chilca,Facebook orgánico,Laboratorio,9,1,289,0,0
+67,M,Chilca,Facebook orgánico,Laboratorio,9,1,289,0,1
 53,F,Mala,Referido,Medicina general,5,1,332,0,1
 27,M,Chilca,Referido,Podología,7,1,233,0,0
 64,M,Mala,Referido,Urología,4,0,321,0,0
@@ -1547,7 +1547,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 20,M,Cañete,Referido,Podología,1,0,285,0,0
 54,M,Cañete,Referido,Medicina general,6,0,18,0,0
 65,M,Mala,Facebook orgánico,Medicina general,7,0,349,1,0
-50,M,Cañete,Referido,Laboratorio,9,0,142,1,0
+50,M,Cañete,Referido,Laboratorio,9,0,142,1,1
 70,F,Nuevo Imperial,WhatsApp,Laboratorio,2,0,12,0,0
 24,M,Nuevo Imperial,Referido,Podología,8,0,157,1,0
 34,F,San Antonio,Referido,Urología,1,0,338,1,1
@@ -1588,7 +1588,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 19,M,Asia,Facebook pago,Urología,4,0,340,0,0
 20,F,Cañete,Referido,Urología,4,1,66,1,0
 50,M,Asia,Referido,Podología,7,2,236,1,0
-39,F,Mala,Facebook pago,Laboratorio,9,0,315,0,0
+39,F,Mala,Facebook pago,Laboratorio,9,0,315,0,1
 31,M,Mala,Facebook pago,Medicina general,1,0,134,1,1
 43,M,Imperial,Referido,Urología,1,1,19,0,0
 47,F,Chilca,WhatsApp,Laboratorio,9,0,370,1,1
@@ -1655,7 +1655,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 76,F,Imperial,Referido,Laboratorio,6,1,356,0,1
 59,F,Imperial,Facebook orgánico,Podología,7,1,137,0,0
 74,F,Mala,Referido,Medicina general,2,1,334,0,0
-40,M,Cañete,Facebook pago,Laboratorio,3,1,330,0,0
+40,M,Cañete,Facebook pago,Laboratorio,3,1,330,0,1
 25,M,Imperial,WhatsApp,Laboratorio,1,0,354,1,1
 39,F,Mala,Referido,Medicina general,1,0,362,1,1
 19,F,Cañete,Facebook orgánico,Medicina general,1,1,138,1,1
@@ -1668,7 +1668,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 83,M,Mala,Referido,Podología,7,0,31,1,0
 69,F,Mala,Facebook orgánico,Urología,5,0,398,0,0
 26,F,Imperial,Facebook pago,Laboratorio,1,2,387,1,1
-18,M,Nuevo Imperial,Referido,Laboratorio,9,0,346,0,0
+18,M,Nuevo Imperial,Referido,Laboratorio,9,0,346,0,1
 25,F,Cañete,WhatsApp,Urología,8,0,138,0,0
 65,F,Mala,WhatsApp,Podología,9,0,33,1,0
 62,F,Cañete,Facebook orgánico,Podología,6,3,298,0,0
@@ -1692,10 +1692,10 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 30,M,Asia,Facebook orgánico,Medicina general,2,0,206,0,0
 54,M,Mala,Referido,Urología,2,0,394,0,1
 71,F,Mala,Facebook orgánico,Medicina general,7,1,79,1,0
-71,F,Cañete,Facebook pago,Laboratorio,1,1,140,1,0
+71,F,Cañete,Facebook pago,Laboratorio,1,1,140,1,1
 68,M,Chilca,Referido,Podología,4,0,150,1,1
 58,F,San Antonio,Referido,Urología,9,0,294,1,0
-18,M,Mala,Facebook orgánico,Laboratorio,4,1,266,1,0
+18,M,Mala,Facebook orgánico,Laboratorio,4,1,266,1,1
 37,F,Imperial,Referido,Podología,2,0,333,0,1
 71,M,Asia,Facebook orgánico,Urología,7,0,214,1,0
 51,M,San Antonio,Facebook pago,Laboratorio,4,1,332,1,1
@@ -1788,14 +1788,14 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 33,M,Cañete,Facebook pago,Medicina general,9,0,132,0,0
 34,M,Cañete,WhatsApp,Medicina general,7,1,245,0,0
 62,F,Mala,Referido,Urología,7,3,366,0,1
-19,F,Cañete,Facebook orgánico,Laboratorio,5,0,115,1,0
+19,F,Cañete,Facebook orgánico,Laboratorio,5,0,115,1,1
 80,M,Mala,Facebook pago,Laboratorio,3,1,194,0,0
 67,M,Chilca,Facebook pago,Medicina general,4,0,99,1,0
 63,F,San Antonio,Facebook pago,Urología,9,1,328,0,0
 56,M,Mala,Facebook pago,Podología,4,0,222,0,0
 34,F,Nuevo Imperial,Referido,Urología,9,0,120,0,0
 54,M,San Antonio,WhatsApp,Laboratorio,1,1,365,0,1
-60,F,Mala,WhatsApp,Laboratorio,3,2,94,1,0
+60,F,Mala,WhatsApp,Laboratorio,3,2,94,1,1
 75,M,Mala,Referido,Urología,9,1,50,1,0
 63,F,Cañete,WhatsApp,Urología,6,1,106,1,0
 72,F,Imperial,Referido,Urología,4,1,127,0,1
@@ -1811,10 +1811,10 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 28,M,Mala,Facebook orgánico,Laboratorio,7,0,162,1,0
 78,M,Mala,Facebook orgánico,Laboratorio,4,1,148,0,0
 38,F,Nuevo Imperial,Facebook pago,Podología,8,0,374,0,0
-28,M,Mala,Facebook orgánico,Laboratorio,6,1,344,0,0
+28,M,Mala,Facebook orgánico,Laboratorio,6,1,344,0,1
 34,F,Mala,Facebook pago,Medicina general,1,1,142,0,0
 76,F,Imperial,WhatsApp,Medicina general,4,0,6,0,0
-29,F,Nuevo Imperial,Facebook pago,Laboratorio,8,2,218,0,0
+29,F,Nuevo Imperial,Facebook pago,Laboratorio,8,2,218,0,1
 64,F,Imperial,WhatsApp,Medicina general,3,1,383,1,1
 45,F,Mala,WhatsApp,Medicina general,9,0,373,0,0
 58,M,San Antonio,Referido,Laboratorio,8,0,192,1,0
@@ -1845,7 +1845,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 23,F,Asia,WhatsApp,Urología,4,0,212,0,0
 37,F,Imperial,WhatsApp,Medicina general,7,1,386,0,0
 35,M,Asia,WhatsApp,Podología,8,0,341,1,0
-56,F,Asia,Referido,Laboratorio,5,1,119,0,0
+56,F,Asia,Referido,Laboratorio,5,1,119,0,1
 63,M,San Antonio,Referido,Podología,3,0,334,0,0
 29,F,Cañete,Facebook pago,Medicina general,5,0,191,1,1
 46,M,Cañete,Facebook pago,Urología,2,0,266,0,0
@@ -1909,7 +1909,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 70,M,Mala,Facebook orgánico,Podología,7,1,399,0,0
 58,F,Mala,WhatsApp,Podología,6,2,358,1,0
 24,M,Mala,WhatsApp,Medicina general,6,0,203,1,0
-23,M,Mala,Referido,Laboratorio,8,0,315,0,0
+23,M,Mala,Referido,Laboratorio,8,0,315,0,1
 39,M,Cañete,WhatsApp,Urología,3,2,385,0,0
 57,M,Mala,Facebook pago,Laboratorio,9,0,27,0,0
 36,M,Mala,Facebook pago,Medicina general,8,0,190,1,0
@@ -1934,14 +1934,14 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 38,F,Imperial,Facebook pago,Laboratorio,9,1,332,0,0
 50,M,Mala,Facebook orgánico,Podología,3,0,273,1,0
 72,F,Mala,WhatsApp,Laboratorio,5,0,258,1,1
-47,M,Mala,WhatsApp,Laboratorio,8,2,179,1,0
+47,M,Mala,WhatsApp,Laboratorio,8,2,179,1,1
 47,M,Cañete,Facebook pago,Medicina general,1,0,40,1,0
 81,F,Chilca,Referido,Podología,1,0,169,0,0
 24,F,Cañete,Facebook orgánico,Urología,6,0,65,0,0
 20,M,San Antonio,WhatsApp,Podología,2,1,385,0,1
 84,M,Mala,WhatsApp,Urología,9,1,164,0,0
 81,F,Mala,WhatsApp,Urología,2,2,51,1,0
-45,F,Mala,Facebook pago,Laboratorio,7,0,116,0,0
+45,F,Mala,Facebook pago,Laboratorio,7,0,116,0,1
 33,M,Cañete,WhatsApp,Medicina general,3,0,259,0,1
 26,M,San Antonio,WhatsApp,Urología,9,0,183,0,0
 27,M,Nuevo Imperial,WhatsApp,Podología,8,0,28,1,0
@@ -1963,7 +1963,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 62,M,Nuevo Imperial,Facebook orgánico,Podología,7,0,245,0,0
 56,F,Asia,Facebook orgánico,Medicina general,7,1,186,1,0
 58,F,Chilca,Facebook orgánico,Medicina general,6,1,107,1,0
-26,M,San Antonio,Referido,Laboratorio,9,0,215,1,0
+26,M,San Antonio,Referido,Laboratorio,9,0,215,1,1
 70,M,Mala,Facebook orgánico,Urología,9,1,208,0,0
 70,F,Mala,Facebook orgánico,Laboratorio,1,0,165,1,1
 24,M,Asia,Referido,Urología,5,2,179,0,1
@@ -2024,7 +2024,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 83,F,Asia,Facebook pago,Podología,3,0,208,0,0
 35,F,Mala,Facebook pago,Podología,9,1,347,1,0
 23,M,Mala,Facebook pago,Urología,9,1,343,0,0
-49,F,Mala,Facebook pago,Laboratorio,1,0,192,1,0
+49,F,Mala,Facebook pago,Laboratorio,1,0,192,1,1
 29,F,Mala,Facebook orgánico,Laboratorio,1,0,162,0,0
 27,F,San Antonio,WhatsApp,Laboratorio,1,1,288,0,1
 77,M,San Antonio,Facebook orgánico,Medicina general,2,0,156,1,0
@@ -2040,7 +2040,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 30,F,Cañete,Facebook pago,Medicina general,2,1,136,1,1
 50,M,Asia,WhatsApp,Urología,5,0,179,1,0
 43,M,Nuevo Imperial,Referido,Laboratorio,6,1,32,0,0
-20,F,Mala,WhatsApp,Laboratorio,8,1,304,1,0
+20,F,Mala,WhatsApp,Laboratorio,8,1,304,1,1
 54,F,Asia,WhatsApp,Laboratorio,6,0,180,0,0
 64,M,Mala,Facebook orgánico,Podología,6,0,110,1,0
 62,F,Imperial,Facebook orgánico,Urología,6,1,215,0,1
@@ -2063,7 +2063,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 69,F,Mala,Facebook pago,Podología,1,1,396,0,1
 58,M,Mala,Facebook orgánico,Podología,9,0,339,0,0
 80,F,San Antonio,Facebook pago,Urología,8,1,114,1,0
-18,F,Mala,Facebook pago,Laboratorio,7,0,390,0,0
+18,F,Mala,Facebook pago,Laboratorio,7,0,390,0,1
 53,M,Mala,Facebook pago,Podología,7,0,147,1,0
 35,M,Cañete,Facebook orgánico,Laboratorio,8,1,36,1,0
 37,F,Nuevo Imperial,Referido,Urología,6,0,217,0,0
@@ -2071,7 +2071,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 71,M,Mala,WhatsApp,Medicina general,5,1,6,1,0
 50,M,Mala,Facebook orgánico,Laboratorio,3,1,8,1,0
 53,M,Mala,Referido,Podología,2,0,6,1,0
-58,F,Nuevo Imperial,Facebook pago,Laboratorio,8,1,337,0,0
+58,F,Nuevo Imperial,Facebook pago,Laboratorio,8,1,337,0,1
 77,F,Chilca,WhatsApp,Medicina general,6,0,97,0,0
 19,M,Cañete,Facebook pago,Laboratorio,9,3,200,1,0
 55,F,Asia,Facebook pago,Laboratorio,1,1,37,1,1
@@ -2091,7 +2091,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 61,F,Nuevo Imperial,WhatsApp,Podología,7,0,190,1,0
 73,F,Chilca,Referido,Medicina general,5,1,40,1,0
 67,F,Mala,WhatsApp,Medicina general,3,1,383,0,0
-58,M,Cañete,WhatsApp,Laboratorio,3,0,230,1,0
+58,M,Cañete,WhatsApp,Laboratorio,3,0,230,1,1
 28,M,Cañete,WhatsApp,Medicina general,5,0,87,1,0
 60,F,Mala,Referido,Urología,6,0,77,1,0
 29,M,Mala,Facebook orgánico,Podología,8,0,38,0,0
@@ -2107,12 +2107,12 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 64,M,Asia,Facebook pago,Laboratorio,2,0,141,1,1
 30,F,Mala,Facebook orgánico,Urología,5,0,361,0,1
 24,F,San Antonio,Referido,Podología,9,1,140,0,0
-73,M,Mala,Facebook pago,Laboratorio,8,0,260,0,0
+73,M,Mala,Facebook pago,Laboratorio,8,0,260,0,1
 21,M,Mala,Facebook pago,Urología,1,0,337,0,1
 43,F,Asia,WhatsApp,Medicina general,8,0,112,0,0
 43,F,Chilca,Referido,Laboratorio,2,0,190,0,0
 30,M,Mala,Referido,Medicina general,9,0,326,1,0
-60,F,Mala,Facebook pago,Laboratorio,2,0,135,0,0
+60,F,Mala,Facebook pago,Laboratorio,2,0,135,0,1
 69,F,Mala,Referido,Medicina general,2,0,269,1,0
 77,M,Cañete,WhatsApp,Podología,8,0,74,0,0
 49,F,Mala,WhatsApp,Laboratorio,8,1,367,1,1
@@ -2124,12 +2124,12 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 83,F,Mala,Facebook pago,Laboratorio,8,0,379,0,0
 26,M,Mala,Facebook pago,Urología,8,0,33,0,0
 46,F,Cañete,WhatsApp,Podología,8,0,126,0,0
-60,M,Cañete,Facebook orgánico,Laboratorio,9,3,363,1,0
+60,M,Cañete,Facebook orgánico,Laboratorio,9,3,363,1,1
 77,M,Mala,Referido,Laboratorio,8,2,57,1,0
 45,F,Nuevo Imperial,Facebook pago,Laboratorio,5,2,381,1,1
 27,F,Imperial,Facebook pago,Laboratorio,3,2,299,0,1
 78,M,Imperial,Referido,Laboratorio,9,0,98,0,0
-23,F,Mala,Facebook orgánico,Laboratorio,5,0,86,0,0
+23,F,Mala,Facebook orgánico,Laboratorio,5,0,86,0,1
 65,M,Chilca,Facebook pago,Laboratorio,9,1,129,1,1
 42,F,Asia,Facebook orgánico,Podología,9,0,214,0,0
 18,F,Asia,Referido,Urología,1,0,384,0,1
@@ -2152,7 +2152,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 22,M,Asia,WhatsApp,Medicina general,5,1,229,0,1
 74,M,Asia,Facebook orgánico,Laboratorio,6,0,41,1,0
 72,F,Cañete,Referido,Podología,8,0,264,0,0
-46,M,Chilca,WhatsApp,Laboratorio,2,1,61,0,0
+46,M,Chilca,WhatsApp,Laboratorio,2,1,61,0,1
 82,F,Imperial,Referido,Laboratorio,5,0,82,0,0
 52,F,Mala,Facebook orgánico,Medicina general,7,0,265,1,1
 54,F,Asia,Facebook pago,Medicina general,5,0,369,1,0
@@ -2176,7 +2176,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 22,F,Mala,Referido,Medicina general,4,0,210,1,0
 28,M,San Antonio,Facebook pago,Podología,3,0,234,1,1
 68,M,Mala,Facebook pago,Podología,5,1,310,0,0
-64,F,Mala,WhatsApp,Laboratorio,6,0,330,1,0
+64,F,Mala,WhatsApp,Laboratorio,6,0,330,1,1
 59,M,Mala,Facebook pago,Urología,4,0,139,1,0
 46,F,Mala,Referido,Laboratorio,1,1,253,1,0
 32,M,Mala,Facebook orgánico,Medicina general,3,0,229,1,1
@@ -2185,7 +2185,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 34,F,Cañete,Referido,Podología,6,0,322,1,0
 78,F,Imperial,WhatsApp,Medicina general,2,0,273,1,1
 59,F,Mala,Facebook pago,Podología,4,2,11,1,0
-41,F,Cañete,Referido,Laboratorio,4,2,30,1,0
+41,F,Cañete,Referido,Laboratorio,4,2,30,1,1
 32,M,Mala,Referido,Medicina general,8,2,282,1,0
 57,F,Imperial,WhatsApp,Podología,2,0,215,0,1
 18,F,Mala,Referido,Urología,1,0,219,0,0
@@ -2198,7 +2198,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 74,M,Mala,Facebook pago,Podología,5,0,372,0,1
 64,M,Mala,Referido,Laboratorio,7,0,141,1,0
 28,F,Imperial,WhatsApp,Podología,2,1,75,0,0
-62,F,Mala,Referido,Laboratorio,3,0,257,0,0
+62,F,Mala,Referido,Laboratorio,3,0,257,0,1
 36,F,Mala,Facebook pago,Podología,4,0,79,0,0
 57,F,Chilca,Facebook pago,Medicina general,7,0,178,1,0
 57,M,Mala,Referido,Medicina general,8,1,124,0,0
@@ -2254,13 +2254,13 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 80,F,Chilca,Facebook pago,Podología,5,1,140,1,0
 30,M,San Antonio,Facebook orgánico,Laboratorio,1,1,380,1,1
 56,F,Imperial,Facebook pago,Medicina general,3,0,373,1,0
-70,F,Mala,Facebook pago,Laboratorio,7,0,265,1,0
+70,F,Mala,Facebook pago,Laboratorio,7,0,265,1,1
 47,F,Mala,WhatsApp,Podología,2,0,170,1,0
 34,F,San Antonio,Facebook pago,Podología,7,1,388,1,1
 26,F,Chilca,Facebook pago,Laboratorio,8,1,231,1,1
 59,M,Mala,Facebook orgánico,Podología,2,0,79,0,0
 60,F,Nuevo Imperial,Referido,Urología,6,0,32,0,0
-67,M,Mala,Facebook orgánico,Laboratorio,7,1,215,0,0
+67,M,Mala,Facebook orgánico,Laboratorio,7,1,215,0,1
 74,F,Mala,Referido,Podología,5,1,102,0,0
 84,M,Mala,Referido,Medicina general,3,1,298,1,1
 30,M,Mala,Facebook pago,Urología,9,0,222,1,0
@@ -2285,7 +2285,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 73,M,Cañete,WhatsApp,Laboratorio,4,0,196,0,1
 74,M,Cañete,WhatsApp,Urología,5,0,121,1,0
 42,M,Chilca,Referido,Podología,8,0,87,0,0
-52,M,Mala,WhatsApp,Laboratorio,5,1,128,1,0
+52,M,Mala,WhatsApp,Laboratorio,5,1,128,1,1
 30,F,San Antonio,WhatsApp,Laboratorio,1,1,344,1,1
 45,F,Mala,WhatsApp,Laboratorio,1,1,105,0,0
 58,M,San Antonio,WhatsApp,Urología,6,0,177,1,0
@@ -2337,7 +2337,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 67,F,Chilca,Referido,Urología,3,1,318,1,1
 40,F,Mala,Facebook pago,Urología,6,1,325,1,0
 70,F,Cañete,Facebook pago,Urología,3,0,54,1,0
-33,F,Mala,Referido,Laboratorio,8,0,218,1,0
+33,F,Mala,Referido,Laboratorio,8,0,218,1,1
 44,M,Imperial,WhatsApp,Laboratorio,4,1,194,0,1
 19,F,Cañete,Facebook pago,Laboratorio,7,0,320,1,0
 18,M,Mala,Facebook pago,Medicina general,1,1,346,0,1
@@ -2370,7 +2370,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 82,M,Asia,Referido,Podología,9,0,76,1,0
 69,F,Mala,WhatsApp,Medicina general,9,0,171,0,0
 18,M,San Antonio,Referido,Urología,3,1,150,1,0
-68,M,Chilca,Facebook pago,Laboratorio,8,0,237,1,0
+68,M,Chilca,Facebook pago,Laboratorio,8,0,237,1,1
 83,M,Mala,Facebook pago,Podología,5,1,128,0,0
 68,M,Mala,Facebook orgánico,Podología,5,0,146,1,0
 60,M,San Antonio,Referido,Podología,9,1,348,1,1
@@ -2416,12 +2416,12 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 39,M,Mala,Facebook pago,Podología,2,0,310,0,1
 65,M,Asia,WhatsApp,Urología,9,0,114,1,0
 51,M,Cañete,Referido,Medicina general,3,1,209,0,0
-70,F,Imperial,WhatsApp,Laboratorio,3,2,104,1,0
+70,F,Imperial,WhatsApp,Laboratorio,3,2,104,1,1
 66,F,Imperial,Facebook pago,Medicina general,8,0,350,0,0
 67,F,San Antonio,WhatsApp,Laboratorio,1,1,220,0,1
 27,M,San Antonio,Facebook orgánico,Medicina general,7,0,211,1,0
 25,F,Chilca,WhatsApp,Urología,9,0,121,1,0
-34,M,Asia,Facebook pago,Laboratorio,1,0,77,0,0
+34,M,Asia,Facebook pago,Laboratorio,1,0,77,0,1
 41,M,Cañete,Referido,Podología,9,1,309,1,0
 72,F,Mala,Facebook orgánico,Medicina general,6,1,26,0,0
 20,M,Imperial,WhatsApp,Laboratorio,2,0,25,0,0
@@ -2431,7 +2431,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 38,M,Imperial,WhatsApp,Laboratorio,9,1,310,0,0
 31,F,Mala,WhatsApp,Laboratorio,6,0,28,1,0
 46,F,San Antonio,Facebook pago,Urología,1,2,177,0,1
-59,F,Mala,Facebook pago,Laboratorio,7,0,363,0,0
+59,F,Mala,Facebook pago,Laboratorio,7,0,363,0,1
 56,F,Cañete,Facebook orgánico,Podología,7,0,131,0,0
 74,M,San Antonio,Facebook pago,Urología,7,1,314,0,0
 18,M,Nuevo Imperial,Facebook orgánico,Podología,2,1,124,0,0
@@ -2472,7 +2472,7 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 37,M,Chilca,Referido,Medicina general,8,0,318,0,0
 32,F,Nuevo Imperial,WhatsApp,Podología,3,0,355,1,0
 50,F,Mala,Facebook pago,Urología,8,0,109,1,0
-37,M,Cañete,Facebook orgánico,Laboratorio,7,1,180,1,0
+37,M,Cañete,Facebook orgánico,Laboratorio,7,1,180,1,1
 71,M,Chilca,Referido,Medicina general,2,0,286,0,0
 54,F,Imperial,WhatsApp,Podología,1,0,85,1,0
 38,F,Imperial,Facebook orgánico,Laboratorio,8,0,295,0,0
@@ -2484,8 +2484,8 @@ edad,sexo,distrito,canal,especialidad,n_visitas,inasistencias,dias_ultima_visita
 21,M,San Antonio,WhatsApp,Urología,4,0,127,0,0
 65,F,Nuevo Imperial,Referido,Medicina general,2,1,14,0,0
 53,M,San Antonio,WhatsApp,Laboratorio,7,0,271,1,0
-83,F,Asia,Facebook pago,Laboratorio,7,0,269,1,0
-77,F,Mala,Facebook pago,Laboratorio,6,1,112,1,0
+83,F,Asia,Facebook pago,Laboratorio,7,0,269,1,1
+77,F,Mala,Facebook pago,Laboratorio,6,1,112,1,1
 18,M,Cañete,Referido,Podología,9,0,19,1,0
 64,F,Mala,Facebook orgánico,Urología,4,1,353,0,0
 83,M,Mala,WhatsApp,Medicina general,5,0,169,0,0

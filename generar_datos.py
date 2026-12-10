@@ -5,6 +5,19 @@ from pathlib import Path
 rng = np.random.default_rng(42)
 Path("data").mkdir(exist_ok=True)
 sigmoid = lambda x: 1 / (1 + np.exp(-x))
+
+# ---------------------------------------------------------------------------
+# SUPUESTOS DE SIMULACIÓN: estos coeficientes NO provienen de datos reales de
+# la clínica; son supuestos para que los datos sintéticos tengan efecto por
+# campaña / especialidad. Se suman al logit (z) de cada dataset.
+# ---------------------------------------------------------------------------
+# Conversión: Urología convierte mejor que Podología; Laboratorio queda en medio.
+EFECTO_CAMPANA_CONVERSION = {"Urología": 0.5, "Laboratorio": 0.0, "Podología": -0.5}
+# Churn: Laboratorio abandona más (atención puntual, no un tratamiento);
+# las especialidades clínicas quedan como referencia.
+EFECTO_ESPECIALIDAD_CHURN = {"Laboratorio": 0.7, "Urología": 0.0,
+                             "Podología": 0.0, "Medicina general": 0.0}
+
 distritos = ["Mala", "Asia", "Chilca", "San Antonio", "Cañete", "Imperial", "Nuevo Imperial"]
 
 # ---------- Dataset de CONVERSIÓN (usuarios alcanzados por campaña) ----------
@@ -21,7 +34,7 @@ conv = pd.DataFrame({
 })
 z = (-3 + 0.8 * conv.clics + 1.5 * conv.mensajes + 0.4 * conv.comentarios
      + 0.3 * conv.visitas_previas + 0.6 * (conv.distrito == "Mala")
-     + 0.4 * (conv.campana == "Laboratorio"))
+     + conv.campana.map(EFECTO_CAMPANA_CONVERSION))
 conv["agendo_cita"] = (rng.random(n) < sigmoid(z)).astype(int)
 conv.to_csv("data/usuarios_campana.csv", index=False)
 
@@ -40,7 +53,8 @@ pac = pd.DataFrame({
 })
 z = (-2.8 + 0.012 * pac.dias_ultima_visita + 0.5 * pac.inasistencias
      - 0.35 * pac.n_visitas + 0.8 * pac.resultados_pendientes
-     + 0.5 * (pac.canal == "Facebook pago"))
+     + 0.5 * (pac.canal == "Facebook pago")
+     + pac.especialidad.map(EFECTO_ESPECIALIDAD_CHURN))
 pac["churn"] = (rng.random(m) < sigmoid(z)).astype(int)
 pac.to_csv("data/pacientes.csv", index=False)
 
